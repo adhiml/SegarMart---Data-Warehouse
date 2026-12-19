@@ -1,0 +1,1001 @@
+transaction_id,sale_date,store_district,state,category,promotion_type,quantity_sold,unit_price,discount_amount,sales_amount,cogs_amount,stock_on_hand_qty,gender,age,membership_type,customer_district,churn_flag
+R00001,2025-04-21,Kepong,Kuala Lumpur,Household,No Promotion,2.0,16.05,0.0,32.1,20.86,80.4,Female,52,Silver,Kepong,Yes
+R00002,2025-06-08,Cheras,Kuala Lumpur,Dairy & Eggs,No Promotion,3.0,6.83,0.0,20.49,16.39,58.2,Male,41,Gold,Cheras,No
+R00003,2025-04-07,Petaling Jaya,Selangor,Household,No Promotion,1.0,6.92,0.0,6.92,4.5,104.1,Female,32,Silver,Petaling Jaya,Yes
+R00004,2025-05-10,Shah Alam,Selangor,Dairy & Eggs,No Promotion,2.0,10.77,0.0,21.54,17.23,41.9,Female,35,Basic,Shah Alam,Yes
+R00005,2025-11-06,Cheras,Kuala Lumpur,Beverages,No Promotion,5.0,4.25,0.0,21.25,14.87,141.2,Male,33,Gold,Cheras,No
+R00006,2025-02-25,Kajang,Selangor,Dairy & Eggs,No Promotion,4.0,4.38,0.0,17.52,14.02,30.2,Male,36,Gold,Kajang,No
+R00007,2025-06-02,Shah Alam,Selangor,Household,Bundle,3.0,24.54,11.04,62.58,47.85,42.3,Male,33,Silver,Klang,No
+R00008,2025-05-04,Bangsar,Kuala Lumpur,Fresh Produce,Bundle,2.13,6.68,2.85,11.38,10.67,16.6,Female,31,Gold,Bangsar,No
+R00009,2025-03-31,Kajang,Selangor,Household,No Promotion,3.0,11.18,0.0,33.54,21.8,86.6,Male,41,Silver,Kajang,No
+R00010,2025-03-27,Klang,Selangor,Dairy & Eggs,No Promotion,1.0,6.43,0.0,6.43,5.14,58.4,Female,43,Silver,Klang,No
+R00011,2025-02-22,Klang,Selangor,Beverages,No Promotion,5.0,3.8,0.0,19.0,13.3,121.8,Male,30,Basic,Klang,Yes
+R00012,2025-08-12,Cheras,Kuala Lumpur,Fresh Produce,No Promotion,0.93,5.52,0.0,5.13,3.85,48.7,Male,22,Basic,Cheras,No
+R00013,2025-07-12,Shah Alam,Selangor,Dry Goods,No Promotion,5.0,14.0,0.0,70.0,52.5,55.2,Female,52,Gold,Cheras,No
+R00014,2025-12-19,Kajang,Selangor,Household,No Promotion,1.0,27.69,0.0,27.69,18.0,72.6,Male,33,Basic,Kajang,Yes
+R00015,2025-11-24,Subang Jaya,Selangor,Fresh Produce,No Promotion,2.91,3.65,0.0,10.62,7.97,21.0,Male,30,Silver,Subang Jaya,No
+R00016,2025-10-20,Bangsar,Kuala Lumpur,Fresh Produce,No Promotion,0.82,9.41,0.0,7.72,5.79,36.0,Male,29,Basic,Petaling Jaya,No
+R00017,2025-11-21,Klang,Selangor,Dry Goods,No Promotion,1.0,23.17,0.0,23.17,17.38,75.8,Male,18,Basic,Klang,No
+R00018,2025-10-23,Kajang,Selangor,Household,No Promotion,3.0,39.82,0.0,119.46,77.65,62.0,Male,34,Basic,Kajang,No
+R00019,2025-03-25,Kepong,Kuala Lumpur,Fresh Produce,Percentage off,1.07,3.54,0.76,3.03,2.84,29.1,Female,39,Silver,Kepong,Yes
+R00020,2025-10-03,Petaling Jaya,Selangor,Beverages,No Promotion,5.0,8.27,0.0,41.35,28.94,178.7,Female,23,Basic,Petaling Jaya,No
+R00021,2025-01-27,Cheras,Kuala Lumpur,Dry Goods,No Promotion,3.0,7.45,0.0,22.35,16.76,77.7,Female,49,Silver,Bangsar,No
+R00022,2025-12-03,Subang Jaya,Selangor,Dairy & Eggs,Bundle,3.0,5.87,3.52,14.09,14.09,23.6,Female,20,Silver,Subang Jaya,No
+R00023,2025-08-26,Petaling Jaya,Selangor,Fresh Produce,No Promotion,0.65,10.49,0.0,6.82,5.11,33.3,Female,42,Basic,Klang,Yes
+R00024,2025-05-23,Cheras,Kuala Lumpur,Dry Goods,No Promotion,2.0,13.53,0.0,27.06,20.29,134.6,Male,22,Basic,Cheras,Yes
+R00025,2025-09-21,Cheras,Kuala Lumpur,Beverages,Bundle,1.0,3.89,0.58,3.31,2.72,119.7,Female,35,Basic,Cheras,No
+R00026,2025-01-08,Cheras,Kuala Lumpur,Fresh Produce,No Promotion,1.61,11.35,0.0,18.27,13.71,19.9,Female,30,Silver,Cheras,Yes
+R00027,2025-01-12,Kajang,Selangor,Household,No Promotion,1.0,22.73,0.0,22.73,14.77,47.7,Female,30,Gold,Shah Alam,No
+R00028,2025-06-14,Shah Alam,Selangor,Fresh Produce,No Promotion,1.92,8.3,0.0,15.94,11.95,18.1,Male,22,Silver,Shah Alam,Yes
+R00029,2025-05-27,Kajang,Selangor,Fresh Produce,No Promotion,0.65,4.87,0.0,3.17,2.37,34.0,Male,45,Basic,Kajang,No
+R00030,2025-02-23,Petaling Jaya,Selangor,Fresh Produce,No Promotion,2.32,7.39,0.0,17.14,12.86,22.5,Male,37,Gold,Petaling Jaya,No
+R00031,2025-09-30,Kepong,Kuala Lumpur,Dry Goods,No Promotion,3.0,25.22,0.0,75.66,56.74,150.0,Female,34,Basic,Subang Jaya,Yes
+R00032,2025-12-07,Subang Jaya,Selangor,Fresh Produce,Bundle,0.75,4.87,0.55,3.1,2.74,22.8,Male,65,Basic,Klang,No
+R00033,2025-01-05,Petaling Jaya,Selangor,Fresh Produce,No Promotion,2.98,11.21,0.0,33.41,25.05,8.5,Male,29,Silver,Petaling Jaya,No
+R00034,2025-03-31,Petaling Jaya,Selangor,Dairy & Eggs,No Promotion,1.0,4.85,0.0,4.85,3.88,45.4,Female,18,Silver,Petaling Jaya,Yes
+R00035,2025-10-19,Petaling Jaya,Selangor,Household,No Promotion,3.0,27.33,0.0,81.99,53.29,37.8,Male,46,Silver,Petaling Jaya,Yes
+R00036,2025-05-28,Shah Alam,Selangor,Household,No Promotion,5.0,33.96,0.0,169.8,110.37,72.2,Female,45,Basic,Shah Alam,Yes
+R00037,2025-11-11,Shah Alam,Selangor,Dairy & Eggs,Percentage off,3.0,14.43,4.33,38.96,34.63,43.7,Female,45,Gold,Shah Alam,No
+R00038,2025-11-11,Subang Jaya,Selangor,Beverages,No Promotion,5.0,5.86,0.0,29.3,20.51,94.4,Female,18,Basic,Subang Jaya,No
+R00039,2025-02-14,Cheras,Kuala Lumpur,Household,No Promotion,1.0,29.55,0.0,29.55,19.21,98.8,Male,56,Gold,Cheras,No
+R00040,2025-11-28,Bangsar,Kuala Lumpur,Beverages,No Promotion,5.0,2.98,0.0,14.9,10.43,64.4,Female,51,Silver,Bangsar,No
+R00041,2025-06-02,Petaling Jaya,Selangor,Fresh Produce,Percentage off,0.93,9.05,1.26,7.16,6.31,4.0,Female,18,Basic,Petaling Jaya,No
+R00042,2025-04-19,Kajang,Selangor,Dry Goods,No Promotion,4.0,15.1,0.0,60.4,45.3,68.9,Male,42,Basic,Kajang,No
+R00043,2025-09-04,Cheras,Kuala Lumpur,Fresh Produce,No Promotion,0.75,3.18,0.0,2.39,1.79,47.2,Female,43,Basic,Subang Jaya,No
+R00044,2025-10-31,Bangsar,Kuala Lumpur,Household,No Promotion,1.0,8.48,0.0,8.48,5.51,101.6,Female,37,Gold,Klang,No
+R00045,2025-08-23,Subang Jaya,Selangor,Dairy & Eggs,No Promotion,2.0,4.99,0.0,9.98,7.98,52.6,Female,32,Gold,Subang Jaya,Yes
+R00046,2025-08-05,Kajang,Selangor,Beverages,No Promotion,3.0,4.9,0.0,14.7,10.29,130.1,Male,59,Gold,Kajang,No
+R00047,2025-08-23,Cheras,Kuala Lumpur,Dry Goods,No Promotion,1.0,17.86,0.0,17.86,13.4,114.0,Female,19,Basic,Cheras,Yes
+R00048,2025-05-29,Petaling Jaya,Selangor,Dairy & Eggs,No Promotion,3.0,6.66,0.0,19.98,15.98,61.8,Male,61,Silver,Petaling Jaya,Yes
+R00049,2025-03-23,Kajang,Selangor,Fresh Produce,No Promotion,2.97,6.67,0.0,19.81,14.86,22.8,Female,46,Silver,Kajang,No
+R00050,2025-11-25,Kepong,Kuala Lumpur,Beverages,Percentage off,2.0,2.54,1.27,3.81,3.56,118.4,Male,22,Silver,Kepong,Yes
+R00051,2025-04-23,Bangsar,Kuala Lumpur,Beverages,No Promotion,3.0,6.48,0.0,19.44,13.61,115.6,Male,47,Gold,Bangsar,No
+R00052,2025-10-09,Cheras,Kuala Lumpur,Beverages,No Promotion,1.0,8.28,0.0,8.28,5.8,88.0,Male,18,Basic,Cheras,Yes
+R00053,2025-03-02,Kajang,Selangor,Household,Bundle,4.0,8.18,4.91,27.81,21.27,54.6,Female,41,Gold,Kajang,No
+R00054,2025-02-22,Bangsar,Kuala Lumpur,Dry Goods,No Promotion,3.0,25.38,0.0,76.14,57.1,55.3,Female,18,Basic,Bangsar,Yes
+R00055,2025-04-13,Cheras,Kuala Lumpur,Dry Goods,No Promotion,4.0,19.34,0.0,77.36,58.02,65.1,Male,52,Basic,Cheras,Yes
+R00056,2025-09-17,Shah Alam,Selangor,Dry Goods,No Promotion,5.0,22.11,0.0,110.55,82.91,58.5,Female,29,Silver,Shah Alam,Yes
+R00057,2025-07-20,Shah Alam,Selangor,Household,No Promotion,5.0,15.38,0.0,76.9,49.99,58.6,Female,52,Basic,Shah Alam,Yes
+R00058,2025-09-22,Kepong,Kuala Lumpur,Dry Goods,No Promotion,1.0,14.75,0.0,14.75,11.06,155.1,Female,63,Silver,Kepong,Yes
+R00059,2025-01-16,Petaling Jaya,Selangor,Fresh Produce,Bundle,2.64,4.06,1.07,9.65,8.04,1.4,Female,46,Gold,Petaling Jaya,No
+R00060,2025-06-12,Cheras,Kuala Lumpur,Dairy & Eggs,No Promotion,5.0,12.7,0.0,63.5,50.8,30.5,Male,58,Basic,Shah Alam,Yes
+R00061,2025-03-11,Subang Jaya,Selangor,Household,No Promotion,3.0,37.57,0.0,112.71,73.26,41.0,Female,52,Gold,Subang Jaya,No
+R00062,2025-02-09,Kajang,Selangor,Fresh Produce,No Promotion,1.4,5.62,0.0,7.87,5.9,44.3,Female,63,Gold,Kajang,No
+R00063,2025-07-21,Subang Jaya,Selangor,Dairy & Eggs,No Promotion,2.0,12.07,0.0,24.14,19.31,54.0,Female,22,Basic,Subang Jaya,Yes
+R00064,2025-12-06,Shah Alam,Selangor,Fresh Produce,No Promotion,1.44,7.52,0.0,10.83,8.12,22.5,Female,31,Gold,Shah Alam,No
+R00065,2025-06-09,Petaling Jaya,Selangor,Beverages,No Promotion,5.0,6.89,0.0,34.45,24.11,167.1,Female,18,Basic,Shah Alam,No
+R00066,2025-09-06,Shah Alam,Selangor,Fresh Produce,No Promotion,2.88,3.25,0.0,9.36,7.02,11.3,Female,52,Silver,Shah Alam,No
+R00067,2025-10-21,Klang,Selangor,Beverages,No Promotion,2.0,2.23,0.0,4.46,3.12,151.6,Male,28,Silver,Klang,No
+R00068,2025-10-27,Shah Alam,Selangor,Fresh Produce,No Promotion,1.83,3.5,0.0,6.4,4.8,32.8,Male,22,Silver,Subang Jaya,Yes
+R00069,2025-11-01,Klang,Selangor,Fresh Produce,No Promotion,2.18,10.89,0.0,23.74,17.81,28.7,Female,54,Gold,Klang,Yes
+R00070,2025-05-23,Petaling Jaya,Selangor,Fresh Produce,No Promotion,0.57,8.92,0.0,5.08,3.81,34.6,Female,30,Basic,Petaling Jaya,Yes
+R00071,2025-12-16,Kajang,Selangor,Dry Goods,No Promotion,5.0,7.14,0.0,35.7,26.78,98.1,Female,40,Basic,Kajang,Yes
+R00072,2025-09-19,Petaling Jaya,Selangor,Fresh Produce,Percentage off,2.46,3.24,1.2,6.77,5.98,8.4,Male,35,Gold,Klang,Yes
+R00073,2025-03-19,Petaling Jaya,Selangor,Household,No Promotion,1.0,6.8,0.0,6.8,4.42,74.0,Female,32,Silver,Petaling Jaya,Yes
+R00074,2025-08-07,Shah Alam,Selangor,Dairy & Eggs,No Promotion,1.0,8.43,0.0,8.43,6.74,40.0,Male,26,Basic,Shah Alam,Yes
+R00075,2025-08-02,Shah Alam,Selangor,Dairy & Eggs,Bundle,5.0,10.49,10.49,41.96,41.96,35.6,Male,37,Gold,Shah Alam,No
+R00076,2025-12-16,Klang,Selangor,Beverages,No Promotion,1.0,2.09,0.0,2.09,1.46,182.0,Male,53,Silver,Klang,Yes
+R00077,2025-02-06,Cheras,Kuala Lumpur,Household,No Promotion,3.0,19.71,0.0,59.13,38.43,58.9,Female,40,Basic,Cheras,No
+R00078,2025-10-12,Klang,Selangor,Fresh Produce,No Promotion,2.57,7.6,0.0,19.53,14.65,20.7,Male,38,Gold,Klang,No
+R00079,2025-01-03,Subang Jaya,Selangor,Dairy & Eggs,No Promotion,2.0,5.46,0.0,10.92,8.74,42.8,Male,54,Gold,Klang,No
+R00080,2025-01-19,Klang,Selangor,Dry Goods,No Promotion,4.0,21.03,0.0,84.12,63.09,95.2,Female,32,Basic,Klang,No
+R00081,2025-04-14,Subang Jaya,Selangor,Dairy & Eggs,No Promotion,5.0,4.59,0.0,22.95,18.36,18.8,Male,33,Silver,Subang Jaya,Yes
+R00082,2025-01-27,Cheras,Kuala Lumpur,Household,No Promotion,2.0,30.08,0.0,60.16,39.1,46.4,Female,48,Silver,Cheras,No
+R00083,2025-06-05,Bangsar,Kuala Lumpur,Dry Goods,No Promotion,2.0,16.75,0.0,33.5,25.12,155.3,Male,39,Gold,Cheras,No
+R00084,2025-06-06,Kepong,Kuala Lumpur,Dairy & Eggs,Percentage off,5.0,10.69,10.69,42.76,42.76,27.3,Female,41,Silver,Kepong,No
+R00085,2025-01-25,Shah Alam,Selangor,Fresh Produce,No Promotion,1.74,10.42,0.0,18.13,13.6,39.9,Female,29,Silver,Shah Alam,Yes
+R00086,2025-04-30,Klang,Selangor,Beverages,No Promotion,3.0,3.48,0.0,10.44,7.31,151.7,Female,41,Basic,Klang,No
+R00087,2025-11-01,Kajang,Selangor,Dairy & Eggs,No Promotion,2.0,4.19,0.0,8.38,6.7,50.4,Female,41,Gold,Kajang,No
+R00088,2025-12-22,Klang,Selangor,Beverages,No Promotion,3.0,8.28,0.0,24.84,17.39,180.2,Male,39,Basic,Klang,Yes
+R00089,2025-04-17,Shah Alam,Selangor,Fresh Produce,No Promotion,0.92,10.96,0.0,10.08,7.56,45.3,Male,42,Silver,Shah Alam,No
+R00090,2025-08-10,Bangsar,Kuala Lumpur,Household,No Promotion,1.0,15.6,0.0,15.6,10.14,93.2,Female,46,Basic,Klang,No
+R00091,2025-02-23,Petaling Jaya,Selangor,Dairy & Eggs,No Promotion,1.0,13.02,0.0,13.02,10.42,58.3,Male,40,Gold,Petaling Jaya,Yes
+R00092,2025-05-25,Kepong,Kuala Lumpur,Dairy & Eggs,No Promotion,3.0,12.77,0.0,38.31,30.65,56.2,Female,60,Basic,Klang,Yes
+R00093,2025-05-28,Kepong,Kuala Lumpur,Fresh Produce,No Promotion,2.13,7.42,0.0,15.8,11.85,34.4,Male,47,Silver,Shah Alam,No
+R00094,2025-09-28,Shah Alam,Selangor,Dry Goods,No Promotion,2.0,28.64,0.0,57.28,42.96,82.9,Female,32,Gold,Shah Alam,No
+R00095,2025-06-03,Kajang,Selangor,Household,Bundle,3.0,32.49,24.37,73.1,63.36,54.4,Male,35,Basic,Petaling Jaya,No
+R00096,2025-01-22,Subang Jaya,Selangor,Household,Bundle,2.0,15.92,6.37,25.47,20.7,27.5,Male,52,Basic,Subang Jaya,No
+R00097,2025-06-12,Klang,Selangor,Fresh Produce,No Promotion,2.32,5.1,0.0,11.83,8.87,28.1,Female,35,Basic,Klang,Yes
+R00098,2025-12-14,Klang,Selangor,Household,No Promotion,5.0,37.16,0.0,185.8,120.77,22.3,Male,52,Gold,Subang Jaya,No
+R00099,2025-11-04,Kepong,Kuala Lumpur,Dry Goods,No Promotion,2.0,28.13,0.0,56.26,42.2,125.1,Female,58,Basic,Kepong,No
+R00100,2025-03-28,Bangsar,Kuala Lumpur,Dry Goods,No Promotion,3.0,22.0,0.0,66.0,49.5,102.9,Female,42,Gold,Bangsar,No
+R00101,2025-03-22,Klang,Selangor,Beverages,Percentage off,1.0,2.72,0.27,2.45,1.9,123.6,Male,23,Silver,Klang,No
+R00102,2025-06-11,Subang Jaya,Selangor,Dry Goods,No Promotion,2.0,13.04,0.0,26.08,19.56,134.8,Male,43,Gold,Subang Jaya,No
+R00103,2025-06-15,Petaling Jaya,Selangor,Fresh Produce,No Promotion,1.29,7.2,0.0,9.29,6.97,25.9,Male,38,Basic,Petaling Jaya,No
+R00104,2025-12-11,Shah Alam,Selangor,Fresh Produce,No Promotion,2.62,11.22,0.0,29.4,22.05,10.5,Female,43,Basic,Shah Alam,No
+R00105,2025-10-18,Klang,Selangor,Dairy & Eggs,No Promotion,3.0,5.14,0.0,15.42,12.34,50.5,Female,47,Gold,Cheras,No
+R00106,2025-10-12,Kajang,Selangor,Beverages,No Promotion,2.0,8.86,0.0,17.72,12.4,189.8,Male,35,Basic,Kajang,Yes
+R00107,2025-12-25,Klang,Selangor,Beverages,No Promotion,2.0,7.41,0.0,14.82,10.37,133.5,Female,29,Basic,Klang,Yes
+R00108,2025-05-15,Cheras,Kuala Lumpur,Household,No Promotion,5.0,29.2,0.0,146.0,94.9,81.8,Male,30,Gold,Cheras,No
+R00109,2025-10-06,Bangsar,Kuala Lumpur,Dry Goods,No Promotion,2.0,18.19,0.0,36.38,27.29,135.0,Female,52,Silver,Bangsar,Yes
+R00110,2025-02-02,Subang Jaya,Selangor,Household,No Promotion,1.0,15.37,0.0,15.37,9.99,94.5,Male,36,Basic,Subang Jaya,Yes
+R00111,2025-05-12,Kepong,Kuala Lumpur,Beverages,No Promotion,2.0,9.01,0.0,18.02,12.61,86.0,Male,34,Basic,Kepong,No
+R00112,2025-07-16,Subang Jaya,Selangor,Household,No Promotion,2.0,23.65,0.0,47.3,30.74,55.0,Female,42,Silver,Subang Jaya,No
+R00113,2025-02-03,Subang Jaya,Selangor,Fresh Produce,No Promotion,2.82,3.24,0.0,9.14,6.85,15.8,Male,40,Basic,Subang Jaya,No
+R00114,2025-06-19,Kepong,Kuala Lumpur,Dry Goods,No Promotion,1.0,12.11,0.0,12.11,9.08,104.7,Female,40,Basic,Kepong,Yes
+R00115,2025-03-07,Kajang,Selangor,Dry Goods,Percentage off,3.0,16.03,9.62,38.47,36.07,56.1,Female,44,Basic,Kajang,No
+R00116,2025-03-10,Kepong,Kuala Lumpur,Fresh Produce,No Promotion,1.21,8.75,0.0,10.59,7.94,33.1,Male,32,Basic,Kepong,Yes
+R00117,2025-07-07,Petaling Jaya,Selangor,Dry Goods,No Promotion,4.0,15.57,0.0,62.28,46.71,83.0,Female,44,Silver,Petaling Jaya,No
+R00118,2025-03-11,Shah Alam,Selangor,Beverages,Percentage off,1.0,9.63,1.44,8.19,6.74,70.7,Male,41,Basic,Shah Alam,No
+R00119,2025-06-19,Subang Jaya,Selangor,Household,No Promotion,3.0,21.52,0.0,64.56,41.96,54.5,Male,40,Basic,Subang Jaya,No
+R00120,2025-07-28,Cheras,Kuala Lumpur,Household,No Promotion,3.0,36.22,0.0,108.66,70.63,44.4,Female,39,Silver,Klang,Yes
+R00121,2025-05-03,Petaling Jaya,Selangor,Beverages,Bundle,5.0,9.36,4.68,42.12,32.76,118.4,Female,40,Basic,Petaling Jaya,No
+R00122,2025-09-28,Klang,Selangor,Fresh Produce,No Promotion,1.03,11.89,0.0,12.25,9.19,23.3,Female,48,Silver,Kajang,No
+R00123,2025-07-02,Kajang,Selangor,Dairy & Eggs,Bundle,3.0,5.56,3.34,13.34,13.34,6.3,Male,21,Basic,Kajang,No
+R00124,2025-01-10,Bangsar,Kuala Lumpur,Fresh Produce,No Promotion,1.21,11.07,0.0,13.39,10.05,29.0,Male,45,Gold,Bangsar,Yes
+R00125,2025-08-26,Kajang,Selangor,Beverages,Bundle,5.0,8.75,6.56,37.19,30.62,126.8,Female,61,Silver,Cheras,No
+R00126,2025-09-15,Subang Jaya,Selangor,Household,No Promotion,1.0,33.54,0.0,33.54,21.8,69.2,Female,37,Basic,Subang Jaya,Yes
+R00127,2025-04-02,Shah Alam,Selangor,Dry Goods,No Promotion,3.0,19.4,0.0,58.2,43.65,82.0,Female,51,Gold,Shah Alam,No
+R00128,2025-05-08,Subang Jaya,Selangor,Dry Goods,No Promotion,3.0,29.9,0.0,89.7,67.27,101.8,Male,23,Basic,Subang Jaya,Yes
+R00129,2025-01-02,Klang,Selangor,Fresh Produce,No Promotion,2.89,10.51,0.0,30.37,22.78,27.0,Female,30,Gold,Klang,No
+R00130,2025-01-13,Petaling Jaya,Selangor,Dairy & Eggs,No Promotion,3.0,10.8,0.0,32.4,25.92,29.8,Female,46,Basic,Petaling Jaya,Yes
+R00131,2025-12-20,Petaling Jaya,Selangor,Dairy & Eggs,No Promotion,3.0,4.51,0.0,13.53,10.82,25.6,Male,37,Basic,Petaling Jaya,No
+R00132,2025-01-03,Kajang,Selangor,Fresh Produce,No Promotion,1.75,8.81,0.0,15.42,11.56,30.0,Female,18,Basic,Kajang,Yes
+R00133,2025-09-27,Kepong,Kuala Lumpur,Dry Goods,No Promotion,1.0,13.82,0.0,13.82,10.36,110.9,Female,41,Silver,Cheras,No
+R00134,2025-06-20,Shah Alam,Selangor,Dairy & Eggs,No Promotion,1.0,6.2,0.0,6.2,4.96,36.7,Female,32,Gold,Shah Alam,Yes
+R00135,2025-10-10,Klang,Selangor,Dry Goods,No Promotion,3.0,25.75,0.0,77.25,57.94,90.9,Female,25,Silver,Klang,Yes
+R00136,2025-12-24,Kepong,Kuala Lumpur,Dairy & Eggs,No Promotion,4.0,11.08,0.0,44.32,35.46,58.1,Male,19,Silver,Kepong,No
+R00137,2025-03-04,Kajang,Selangor,Beverages,No Promotion,2.0,8.87,0.0,17.74,12.42,132.0,Male,30,Basic,Klang,Yes
+R00138,2025-09-06,Cheras,Kuala Lumpur,Dairy & Eggs,Percentage off,5.0,6.53,8.16,24.49,26.12,0.0,Male,47,Basic,Cheras,No
+R00139,2025-05-25,Shah Alam,Selangor,Dry Goods,No Promotion,1.0,12.65,0.0,12.65,9.49,89.3,Male,21,Basic,Subang Jaya,Yes
+R00140,2025-07-08,Kajang,Selangor,Dairy & Eggs,No Promotion,3.0,10.28,0.0,30.84,24.67,39.4,Male,30,Basic,Kajang,No
+R00141,2025-03-28,Cheras,Kuala Lumpur,Dry Goods,No Promotion,5.0,24.72,0.0,123.6,92.7,102.2,Female,50,Gold,Cheras,No
+R00142,2025-06-28,Subang Jaya,Selangor,Dry Goods,No Promotion,2.0,16.53,0.0,33.06,24.8,102.6,Female,21,Basic,Subang Jaya,Yes
+R00143,2025-02-15,Kajang,Selangor,Fresh Produce,No Promotion,1.99,8.18,0.0,16.28,12.21,43.0,Male,23,Basic,Klang,Yes
+R00144,2025-04-29,Cheras,Kuala Lumpur,Dry Goods,Bundle,3.0,10.8,3.24,29.16,24.3,134.4,Female,45,Basic,Cheras,Yes
+R00145,2025-05-30,Subang Jaya,Selangor,Dry Goods,Bundle,5.0,19.91,14.93,84.62,74.66,70.3,Female,18,Silver,Subang Jaya,No
+R00146,2025-01-21,Petaling Jaya,Selangor,Beverages,No Promotion,5.0,8.34,0.0,41.7,29.19,150.6,Male,35,Silver,Petaling Jaya,No
+R00147,2025-12-08,Kajang,Selangor,Dairy & Eggs,No Promotion,3.0,13.37,0.0,40.11,32.09,32.2,Female,33,Basic,Kajang,Yes
+R00148,2025-09-02,Subang Jaya,Selangor,Household,No Promotion,4.0,17.3,0.0,69.2,44.98,40.2,Male,43,Silver,Kajang,No
+R00149,2025-03-07,Shah Alam,Selangor,Dry Goods,No Promotion,4.0,17.42,0.0,69.68,52.26,111.9,Male,47,Gold,Shah Alam,No
+R00150,2025-02-10,Shah Alam,Selangor,Household,No Promotion,4.0,28.36,0.0,113.44,73.74,42.2,Female,53,Gold,Shah Alam,No
+R00151,2025-04-25,Petaling Jaya,Selangor,Beverages,Percentage off,2.0,3.99,1.2,6.78,5.59,74.4,Female,20,Silver,Petaling Jaya,No
+R00152,2025-08-20,Bangsar,Kuala Lumpur,Dry Goods,Bundle,3.0,17.04,12.78,38.34,38.34,91.5,Female,45,Basic,Kajang,No
+R00153,2025-03-22,Shah Alam,Selangor,Fresh Produce,No Promotion,2.8,11.31,0.0,31.67,23.75,37.4,Female,36,Basic,Subang Jaya,No
+R00154,2025-07-01,Klang,Selangor,Dry Goods,No Promotion,5.0,25.58,0.0,127.9,95.92,97.6,Female,22,Basic,Klang,Yes
+R00155,2025-09-10,Bangsar,Kuala Lumpur,Fresh Produce,No Promotion,1.3,3.51,0.0,4.56,3.42,41.4,Female,63,Basic,Bangsar,Yes
+R00156,2025-11-25,Klang,Selangor,Beverages,Percentage off,2.0,5.46,2.73,8.19,7.64,161.1,Female,36,Basic,Klang,No
+R00157,2025-11-28,Subang Jaya,Selangor,Beverages,No Promotion,5.0,8.44,0.0,42.2,29.54,163.4,Female,35,Gold,Subang Jaya,No
+R00158,2025-03-13,Petaling Jaya,Selangor,Fresh Produce,No Promotion,1.55,5.01,0.0,7.77,5.82,21.9,Female,56,Gold,Petaling Jaya,No
+R00159,2025-04-12,Petaling Jaya,Selangor,Fresh Produce,No Promotion,2.88,9.56,0.0,27.53,20.65,17.1,Female,45,Basic,Cheras,No
+R00160,2025-05-30,Cheras,Kuala Lumpur,Fresh Produce,No Promotion,2.36,7.79,0.0,18.38,13.79,31.2,Female,58,Basic,Cheras,Yes
+R00161,2025-04-03,Subang Jaya,Selangor,Fresh Produce,No Promotion,1.75,4.57,0.0,8.0,6.0,36.2,Female,20,Basic,Cheras,No
+R00162,2025-05-18,Subang Jaya,Selangor,Dairy & Eggs,No Promotion,3.0,5.57,0.0,16.71,13.37,58.1,Female,49,Gold,Subang Jaya,No
+R00163,2025-01-19,Subang Jaya,Selangor,Dairy & Eggs,Bundle,3.0,9.14,4.11,23.31,21.94,11.5,Male,33,Basic,Subang Jaya,No
+R00164,2025-07-31,Kajang,Selangor,Household,No Promotion,4.0,6.43,0.0,25.72,16.72,28.2,Female,44,Basic,Kajang,No
+R00165,2025-11-02,Subang Jaya,Selangor,Beverages,Percentage off,3.0,2.26,1.69,5.09,4.75,109.2,Male,40,Basic,Subang Jaya,No
+R00166,2025-12-18,Kajang,Selangor,Fresh Produce,No Promotion,1.99,5.81,0.0,11.56,8.67,15.7,Female,48,Basic,Kajang,No
+R00167,2025-07-07,Petaling Jaya,Selangor,Fresh Produce,No Promotion,0.84,9.66,0.0,8.11,6.09,22.0,Female,44,Silver,Klang,No
+R00168,2025-12-08,Kajang,Selangor,Dairy & Eggs,No Promotion,2.0,9.34,0.0,18.68,14.94,69.0,Female,49,Basic,Shah Alam,Yes
+R00169,2025-05-29,Kajang,Selangor,Beverages,No Promotion,1.0,8.51,0.0,8.51,5.96,136.3,Female,37,Basic,Kajang,Yes
+R00170,2025-10-21,Cheras,Kuala Lumpur,Beverages,No Promotion,4.0,6.33,0.0,25.32,17.72,153.1,Male,59,Silver,Cheras,Yes
+R00171,2025-12-25,Bangsar,Kuala Lumpur,Dairy & Eggs,Percentage off,3.0,10.24,6.14,24.58,24.58,32.6,Female,43,Gold,Klang,No
+R00172,2025-02-08,Petaling Jaya,Selangor,Fresh Produce,No Promotion,1.12,3.46,0.0,3.88,2.91,17.4,Male,37,Basic,Petaling Jaya,No
+R00173,2025-08-22,Klang,Selangor,Dairy & Eggs,Percentage off,1.0,7.64,1.15,6.49,6.11,29.3,Female,28,Basic,Kepong,Yes
+R00174,2025-07-13,Kajang,Selangor,Beverages,No Promotion,3.0,6.56,0.0,19.68,13.78,127.9,Male,33,Basic,Kajang,Yes
+R00175,2025-04-04,Cheras,Kuala Lumpur,Household,No Promotion,1.0,8.3,0.0,8.3,5.4,93.6,Male,31,Gold,Cheras,No
+R00176,2025-04-29,Kepong,Kuala Lumpur,Fresh Produce,No Promotion,0.67,4.84,0.0,3.24,2.43,36.4,Female,39,Silver,Kepong,Yes
+R00177,2025-02-27,Subang Jaya,Selangor,Beverages,No Promotion,3.0,2.56,0.0,7.68,5.38,107.7,Female,37,Basic,Subang Jaya,Yes
+R00178,2025-09-18,Cheras,Kuala Lumpur,Dairy & Eggs,Percentage off,4.0,7.79,3.12,28.04,24.93,1.5,Male,39,Silver,Cheras,No
+R00179,2025-03-14,Shah Alam,Selangor,Beverages,Bundle,3.0,4.13,2.48,9.91,8.67,78.7,Male,40,Silver,Cheras,No
+R00180,2025-05-21,Kepong,Kuala Lumpur,Beverages,Percentage off,1.0,6.69,1.67,5.02,4.68,172.1,Male,57,Gold,Kepong,No
+R00181,2025-01-13,Cheras,Kuala Lumpur,Fresh Produce,No Promotion,2.07,4.15,0.0,8.59,6.44,20.6,Female,48,Gold,Cheras,No
+R00182,2025-06-07,Klang,Selangor,Dairy & Eggs,No Promotion,4.0,6.05,0.0,24.2,19.36,20.0,Female,45,Silver,Klang,Yes
+R00183,2025-04-05,Cheras,Kuala Lumpur,Beverages,No Promotion,5.0,6.48,0.0,32.4,22.68,149.4,Male,42,Gold,Cheras,No
+R00184,2025-11-26,Subang Jaya,Selangor,Dry Goods,Percentage off,2.0,26.93,13.46,40.4,40.39,121.7,Female,32,Gold,Subang Jaya,No
+R00185,2025-07-27,Cheras,Kuala Lumpur,Fresh Produce,No Promotion,1.94,5.84,0.0,11.33,8.5,38.5,Male,29,Gold,Kajang,No
+R00186,2025-12-03,Subang Jaya,Selangor,Fresh Produce,No Promotion,1.65,4.12,0.0,6.8,5.1,17.0,Male,46,Basic,Subang Jaya,No
+R00187,2025-07-31,Klang,Selangor,Beverages,No Promotion,4.0,7.52,0.0,30.08,21.06,85.2,Male,41,Silver,Klang,No
+R00188,2025-01-08,Subang Jaya,Selangor,Household,Percentage off,5.0,11.25,14.06,42.19,36.56,31.5,Male,29,Basic,Subang Jaya,No
+R00189,2025-03-21,Cheras,Kuala Lumpur,Dry Goods,No Promotion,1.0,20.3,0.0,20.3,15.23,69.7,Female,36,Basic,Cheras,Yes
+R00190,2025-04-26,Klang,Selangor,Beverages,No Promotion,5.0,3.68,0.0,18.4,12.88,124.0,Female,49,Gold,Shah Alam,No
+R00191,2025-01-31,Klang,Selangor,Beverages,No Promotion,1.0,5.3,0.0,5.3,3.71,96.7,Female,29,Basic,Klang,Yes
+R00192,2025-11-26,Cheras,Kuala Lumpur,Fresh Produce,No Promotion,1.93,3.85,0.0,7.43,5.57,35.4,Male,39,Silver,Cheras,Yes
+R00193,2025-11-20,Cheras,Kuala Lumpur,Household,No Promotion,2.0,28.0,0.0,56.0,36.4,43.3,Male,23,Silver,Cheras,Yes
+R00194,2025-09-25,Kajang,Selangor,Dairy & Eggs,No Promotion,3.0,10.48,0.0,31.44,25.15,61.4,Male,47,Basic,Kajang,No
+R00195,2025-12-05,Shah Alam,Selangor,Dairy & Eggs,No Promotion,5.0,4.91,0.0,24.55,19.64,25.0,Male,22,Silver,Shah Alam,No
+R00196,2025-11-11,Kepong,Kuala Lumpur,Dry Goods,No Promotion,1.0,16.59,0.0,16.59,12.44,132.6,Female,40,Basic,Kepong,Yes
+R00197,2025-08-05,Petaling Jaya,Selangor,Dry Goods,No Promotion,3.0,20.42,0.0,61.26,45.95,131.7,Male,28,Gold,Petaling Jaya,No
+R00198,2025-07-25,Subang Jaya,Selangor,Dry Goods,No Promotion,3.0,8.98,0.0,26.94,20.21,91.9,Female,42,Silver,Klang,No
+R00199,2025-12-02,Cheras,Kuala Lumpur,Household,No Promotion,3.0,10.98,0.0,32.94,21.41,72.3,Male,27,Basic,Cheras,Yes
+R00200,2025-12-17,Shah Alam,Selangor,Fresh Produce,Percentage off,2.34,5.02,2.35,9.4,8.81,0.0,Male,24,Gold,Shah Alam,No
+R00201,2025-08-28,Shah Alam,Selangor,Fresh Produce,No Promotion,2.17,3.05,0.0,6.62,4.96,26.1,Female,43,Basic,Shah Alam,Yes
+R00202,2025-07-22,Cheras,Kuala Lumpur,Household,No Promotion,4.0,39.08,0.0,156.32,101.61,40.5,Female,32,Basic,Cheras,Yes
+R00203,2025-01-25,Kepong,Kuala Lumpur,Dry Goods,Bundle,3.0,24.75,11.14,63.11,55.69,115.6,Male,57,Gold,Kepong,No
+R00204,2025-10-17,Kajang,Selangor,Beverages,No Promotion,1.0,3.48,0.0,3.48,2.44,174.4,Male,45,Gold,Kajang,Yes
+R00205,2025-07-12,Shah Alam,Selangor,Fresh Produce,No Promotion,1.68,11.32,0.0,19.02,14.26,41.2,Female,44,Gold,Shah Alam,No
+R00206,2025-10-10,Klang,Selangor,Beverages,No Promotion,2.0,5.91,0.0,11.82,8.27,135.0,Male,60,Gold,Klang,No
+R00207,2025-10-11,Petaling Jaya,Selangor,Dry Goods,Percentage off,3.0,26.47,19.85,59.56,59.56,73.2,Male,32,Gold,Petaling Jaya,No
+R00208,2025-11-10,Petaling Jaya,Selangor,Fresh Produce,Percentage off,2.49,11.69,2.91,26.2,21.83,7.2,Female,45,Basic,Petaling Jaya,No
+R00209,2025-01-07,Kepong,Kuala Lumpur,Dairy & Eggs,No Promotion,2.0,11.2,0.0,22.4,17.92,28.4,Female,65,Basic,Kepong,No
+R00210,2025-05-29,Shah Alam,Selangor,Dry Goods,No Promotion,4.0,9.97,0.0,39.88,29.91,128.9,Male,45,Gold,Shah Alam,Yes
+R00211,2025-10-17,Bangsar,Kuala Lumpur,Beverages,No Promotion,5.0,2.02,0.0,10.1,7.07,78.0,Female,35,Silver,Klang,Yes
+R00212,2025-07-18,Cheras,Kuala Lumpur,Fresh Produce,No Promotion,2.56,7.13,0.0,18.25,13.69,21.1,Female,32,Basic,Cheras,Yes
+R00213,2025-08-29,Kajang,Selangor,Dry Goods,No Promotion,1.0,29.25,0.0,29.25,21.94,121.5,Male,45,Silver,Kajang,No
+R00214,2025-12-14,Petaling Jaya,Selangor,Dairy & Eggs,Percentage off,5.0,9.78,7.33,41.57,39.12,27.5,Female,40,Basic,Petaling Jaya,No
+R00215,2025-06-07,Subang Jaya,Selangor,Beverages,No Promotion,2.0,10.0,0.0,20.0,14.0,80.4,Male,41,Silver,Bangsar,Yes
+R00216,2025-09-22,Bangsar,Kuala Lumpur,Fresh Produce,No Promotion,0.7,7.69,0.0,5.38,4.04,21.8,Male,41,Silver,Bangsar,Yes
+R00217,2025-10-06,Klang,Selangor,Fresh Produce,No Promotion,1.63,11.95,0.0,19.48,14.61,28.9,Male,39,Basic,Shah Alam,No
+R00218,2025-12-14,Shah Alam,Selangor,Household,Percentage off,2.0,36.2,18.1,54.3,47.06,25.7,Male,38,Basic,Shah Alam,Yes
+R00219,2025-02-10,Bangsar,Kuala Lumpur,Household,No Promotion,2.0,14.6,0.0,29.2,18.98,71.7,Male,37,Basic,Klang,Yes
+R00220,2025-10-04,Subang Jaya,Selangor,Fresh Produce,Percentage off,2.75,8.58,3.54,20.06,17.7,12.4,Female,38,Basic,Kajang,No
+R00221,2025-01-04,Kepong,Kuala Lumpur,Household,No Promotion,2.0,32.03,0.0,64.06,41.64,40.8,Male,37,Silver,Kepong,No
+R00222,2025-08-01,Cheras,Kuala Lumpur,Household,No Promotion,3.0,27.73,0.0,83.19,54.07,80.1,Female,37,Gold,Cheras,No
+R00223,2025-01-30,Cheras,Kuala Lumpur,Household,Percentage off,1.0,37.72,9.43,28.29,24.52,83.5,Male,45,Basic,Cheras,Yes
+R00224,2025-01-08,Klang,Selangor,Dry Goods,No Promotion,2.0,28.49,0.0,56.98,42.74,109.8,Female,42,Gold,Klang,No
+R00225,2025-03-06,Petaling Jaya,Selangor,Beverages,No Promotion,1.0,6.06,0.0,6.06,4.24,147.2,Female,24,Basic,Petaling Jaya,Yes
+R00226,2025-10-16,Kepong,Kuala Lumpur,Fresh Produce,No Promotion,2.66,11.07,0.0,29.45,22.08,17.9,Male,26,Basic,Klang,Yes
+R00227,2025-08-06,Kajang,Selangor,Household,No Promotion,4.0,39.35,0.0,157.4,102.31,48.7,Female,42,Basic,Kajang,Yes
+R00228,2025-09-02,Kajang,Selangor,Fresh Produce,No Promotion,0.64,3.57,0.0,2.28,1.71,23.5,Female,51,Gold,Kajang,No
+R00229,2025-03-24,Kajang,Selangor,Household,Bundle,5.0,36.95,46.19,138.56,120.09,45.2,Female,35,Silver,Kajang,No
+R00230,2025-03-14,Subang Jaya,Selangor,Dairy & Eggs,No Promotion,2.0,13.74,0.0,27.48,21.98,43.3,Female,29,Basic,Bangsar,Yes
+R00231,2025-08-24,Subang Jaya,Selangor,Fresh Produce,Percentage off,2.57,7.87,2.02,18.21,15.17,0.0,Male,41,Silver,Subang Jaya,No
+R00232,2025-05-17,Bangsar,Kuala Lumpur,Dairy & Eggs,No Promotion,1.0,9.66,0.0,9.66,7.73,51.2,Male,35,Basic,Bangsar,Yes
+R00233,2025-05-20,Subang Jaya,Selangor,Beverages,No Promotion,4.0,4.11,0.0,16.44,11.51,166.0,Female,18,Basic,Subang Jaya,No
+R00234,2025-09-02,Petaling Jaya,Selangor,Dairy & Eggs,No Promotion,1.0,11.65,0.0,11.65,9.32,65.1,Female,59,Gold,Petaling Jaya,No
+R00235,2025-05-06,Subang Jaya,Selangor,Dairy & Eggs,No Promotion,2.0,12.61,0.0,25.22,20.18,49.8,Male,32,Silver,Subang Jaya,No
+R00236,2025-09-13,Kajang,Selangor,Dairy & Eggs,No Promotion,1.0,7.35,0.0,7.35,5.88,74.5,Female,45,Silver,Kajang,No
+R00237,2025-07-17,Petaling Jaya,Selangor,Beverages,No Promotion,5.0,4.24,0.0,21.2,14.84,147.3,Female,31,Gold,Petaling Jaya,No
+R00238,2025-03-27,Kepong,Kuala Lumpur,Beverages,No Promotion,3.0,3.94,0.0,11.82,8.27,151.2,Female,43,Basic,Klang,No
+R00239,2025-06-07,Cheras,Kuala Lumpur,Beverages,No Promotion,1.0,6.54,0.0,6.54,4.58,203.3,Male,32,Silver,Cheras,Yes
+R00240,2025-06-21,Subang Jaya,Selangor,Beverages,Bundle,2.0,4.69,1.41,7.97,6.57,118.1,Male,21,Basic,Subang Jaya,No
+R00241,2025-02-10,Kepong,Kuala Lumpur,Fresh Produce,No Promotion,0.65,4.28,0.0,2.78,2.09,51.4,Male,29,Basic,Kepong,Yes
+R00242,2025-04-05,Kajang,Selangor,Beverages,No Promotion,1.0,4.77,0.0,4.77,3.34,137.1,Female,30,Silver,Kajang,No
+R00243,2025-12-01,Bangsar,Kuala Lumpur,Dry Goods,Bundle,4.0,11.35,4.54,40.86,34.05,111.1,Female,26,Basic,Bangsar,No
+R00244,2025-12-08,Bangsar,Kuala Lumpur,Dry Goods,No Promotion,4.0,14.05,0.0,56.2,42.15,97.2,Female,38,Silver,Shah Alam,No
+R00245,2025-08-03,Kepong,Kuala Lumpur,Beverages,Percentage off,2.0,8.76,4.38,13.14,12.26,179.1,Female,60,Silver,Kepong,No
+R00246,2025-11-02,Subang Jaya,Selangor,Household,No Promotion,4.0,12.12,0.0,48.48,31.51,45.4,Female,40,Silver,Subang Jaya,No
+R00247,2025-01-13,Cheras,Kuala Lumpur,Beverages,Bundle,4.0,9.54,3.82,34.34,26.71,141.9,Female,18,Gold,Kajang,No
+R00248,2025-11-30,Subang Jaya,Selangor,Dry Goods,No Promotion,4.0,29.81,0.0,119.24,89.43,114.6,Female,38,Basic,Subang Jaya,Yes
+R00249,2025-10-27,Petaling Jaya,Selangor,Beverages,No Promotion,3.0,7.81,0.0,23.43,16.4,148.7,Female,34,Gold,Petaling Jaya,Yes
+R00250,2025-11-29,Kajang,Selangor,Dry Goods,No Promotion,3.0,9.16,0.0,27.48,20.61,111.3,Female,28,Basic,Kajang,Yes
+R00251,2025-10-22,Petaling Jaya,Selangor,Dairy & Eggs,No Promotion,3.0,11.03,0.0,33.09,26.47,59.0,Female,24,Silver,Petaling Jaya,No
+R00252,2025-05-17,Klang,Selangor,Household,No Promotion,4.0,22.75,0.0,91.0,59.15,69.5,Male,37,Gold,Kepong,No
+R00253,2025-01-12,Kepong,Kuala Lumpur,Beverages,No Promotion,4.0,8.85,0.0,35.4,24.78,91.2,Female,18,Silver,Kepong,Yes
+R00254,2025-01-12,Cheras,Kuala Lumpur,Dry Goods,No Promotion,4.0,5.91,0.0,23.64,17.73,141.0,Male,37,Basic,Cheras,Yes
+R00255,2025-07-30,Bangsar,Kuala Lumpur,Beverages,No Promotion,1.0,3.53,0.0,3.53,2.47,95.8,Male,35,Basic,Bangsar,Yes
+R00256,2025-04-13,Cheras,Kuala Lumpur,Dry Goods,No Promotion,4.0,18.92,0.0,75.68,56.76,108.9,Female,37,Basic,Cheras,No
+R00257,2025-04-29,Shah Alam,Selangor,Fresh Produce,No Promotion,1.08,9.67,0.0,10.44,7.83,43.7,Female,30,Silver,Bangsar,No
+R00258,2025-05-19,Bangsar,Kuala Lumpur,Beverages,No Promotion,2.0,4.9,0.0,9.8,6.86,100.0,Female,52,Silver,Bangsar,Yes
+R00259,2025-08-01,Bangsar,Kuala Lumpur,Dry Goods,No Promotion,3.0,6.67,0.0,20.01,15.01,135.8,Female,41,Gold,Bangsar,No
+R00260,2025-07-11,Bangsar,Kuala Lumpur,Dairy & Eggs,No Promotion,5.0,5.61,0.0,28.05,22.44,15.8,Female,32,Silver,Bangsar,Yes
+R00261,2025-09-22,Cheras,Kuala Lumpur,Dry Goods,No Promotion,2.0,6.71,0.0,13.42,10.06,104.7,Male,30,Silver,Cheras,Yes
+R00262,2025-10-11,Bangsar,Kuala Lumpur,Dairy & Eggs,Percentage off,3.0,4.89,2.93,11.74,11.74,8.0,Female,46,Gold,Bangsar,No
+R00263,2025-09-11,Shah Alam,Selangor,Fresh Produce,No Promotion,1.01,3.07,0.0,3.1,2.33,32.2,Male,58,Gold,Shah Alam,No
+R00264,2025-06-20,Kepong,Kuala Lumpur,Fresh Produce,No Promotion,1.24,6.85,0.0,8.49,6.37,17.3,Male,45,Gold,Subang Jaya,Yes
+R00265,2025-09-09,Klang,Selangor,Fresh Produce,No Promotion,1.53,9.2,0.0,14.08,10.56,20.2,Male,37,Basic,Klang,Yes
+R00266,2025-01-07,Klang,Selangor,Household,No Promotion,3.0,32.05,0.0,96.15,62.5,93.9,Male,48,Gold,Klang,No
+R00267,2025-06-20,Klang,Selangor,Fresh Produce,No Promotion,2.36,5.06,0.0,11.94,8.96,30.2,Female,53,Gold,Klang,No
+R00268,2025-10-22,Shah Alam,Selangor,Dry Goods,No Promotion,4.0,15.34,0.0,61.36,46.02,110.3,Male,43,Silver,Shah Alam,Yes
+R00269,2025-08-27,Klang,Selangor,Dry Goods,No Promotion,3.0,24.57,0.0,73.71,55.28,82.7,Female,27,Gold,Klang,No
+R00270,2025-12-07,Kajang,Selangor,Dry Goods,Percentage off,5.0,10.44,5.22,46.98,39.15,113.2,Male,32,Gold,Kajang,No
+R00271,2025-11-03,Subang Jaya,Selangor,Dry Goods,No Promotion,4.0,29.11,0.0,116.44,87.33,54.6,Female,44,Gold,Subang Jaya,No
+R00272,2025-09-02,Kepong,Kuala Lumpur,Beverages,No Promotion,1.0,2.99,0.0,2.99,2.09,151.9,Male,40,Basic,Kepong,No
+R00273,2025-02-28,Kepong,Kuala Lumpur,Beverages,Percentage off,4.0,3.21,1.93,10.91,8.99,123.9,Female,41,Gold,Kepong,No
+R00274,2025-09-01,Petaling Jaya,Selangor,Fresh Produce,No Promotion,1.91,5.45,0.0,10.41,7.81,41.6,Male,58,Gold,Petaling Jaya,No
+R00275,2025-07-15,Kepong,Kuala Lumpur,Dairy & Eggs,No Promotion,5.0,6.12,0.0,30.6,24.48,45.3,Female,39,Gold,Kepong,Yes
+R00276,2025-12-19,Petaling Jaya,Selangor,Dairy & Eggs,No Promotion,4.0,13.57,0.0,54.28,43.42,30.4,Male,38,Silver,Petaling Jaya,Yes
+R00277,2025-10-02,Bangsar,Kuala Lumpur,Beverages,No Promotion,3.0,7.83,0.0,23.49,16.44,190.5,Female,18,Silver,Petaling Jaya,No
+R00278,2025-08-15,Kepong,Kuala Lumpur,Dairy & Eggs,No Promotion,2.0,6.88,0.0,13.76,11.01,43.6,Female,29,Basic,Kajang,Yes
+R00279,2025-05-11,Bangsar,Kuala Lumpur,Beverages,No Promotion,5.0,3.55,0.0,17.75,12.42,171.1,Male,54,Silver,Subang Jaya,No
+R00280,2025-10-21,Shah Alam,Selangor,Fresh Produce,No Promotion,2.67,4.23,0.0,11.29,8.47,8.5,Female,41,Silver,Shah Alam,No
+R00281,2025-10-14,Subang Jaya,Selangor,Dry Goods,No Promotion,1.0,10.84,0.0,10.84,8.13,137.9,Male,40,Basic,Subang Jaya,Yes
+R00282,2025-05-20,Shah Alam,Selangor,Dairy & Eggs,No Promotion,5.0,6.22,0.0,31.1,24.88,50.1,Female,35,Basic,Shah Alam,No
+R00283,2025-01-18,Kajang,Selangor,Beverages,No Promotion,5.0,3.24,0.0,16.2,11.34,120.0,Male,40,Silver,Kajang,No
+R00284,2025-08-03,Subang Jaya,Selangor,Dry Goods,Percentage off,4.0,20.61,20.61,61.83,61.83,112.1,Female,33,Gold,Subang Jaya,No
+R00285,2025-11-14,Kepong,Kuala Lumpur,Fresh Produce,No Promotion,2.89,9.14,0.0,26.41,19.81,26.7,Male,34,Gold,Kepong,No
+R00286,2025-07-15,Petaling Jaya,Selangor,Fresh Produce,No Promotion,1.95,4.81,0.0,9.38,7.03,32.6,Male,37,Basic,Kepong,Yes
+R00287,2025-02-27,Bangsar,Kuala Lumpur,Household,No Promotion,1.0,36.39,0.0,36.39,23.65,89.6,Male,37,Basic,Bangsar,Yes
+R00288,2025-03-22,Cheras,Kuala Lumpur,Dairy & Eggs,No Promotion,3.0,5.12,0.0,15.36,12.29,42.5,Male,51,Silver,Cheras,No
+R00289,2025-09-19,Subang Jaya,Selangor,Dairy & Eggs,No Promotion,5.0,4.55,0.0,22.75,18.2,41.3,Male,39,Silver,Subang Jaya,Yes
+R00290,2025-02-12,Kepong,Kuala Lumpur,Beverages,Bundle,5.0,6.96,3.48,31.32,24.36,107.2,Male,36,Silver,Kepong,No
+R00291,2025-02-04,Bangsar,Kuala Lumpur,Dairy & Eggs,No Promotion,3.0,11.39,0.0,34.17,27.34,23.4,Female,25,Silver,Bangsar,No
+R00292,2025-05-27,Klang,Selangor,Dry Goods,Bundle,2.0,20.05,4.01,36.09,30.08,132.3,Male,38,Gold,Subang Jaya,No
+R00293,2025-05-13,Klang,Selangor,Dairy & Eggs,No Promotion,5.0,5.06,0.0,25.3,20.24,11.5,Female,45,Silver,Klang,Yes
+R00294,2025-10-12,Bangsar,Kuala Lumpur,Fresh Produce,No Promotion,1.97,10.83,0.0,21.34,16.0,14.3,Female,41,Gold,Klang,No
+R00295,2025-11-15,Klang,Selangor,Fresh Produce,No Promotion,2.53,9.78,0.0,24.74,18.56,23.6,Female,49,Silver,Klang,No
+R00296,2025-04-19,Kepong,Kuala Lumpur,Household,Percentage off,5.0,12.1,12.1,48.4,39.33,26.0,Female,53,Basic,Kepong,No
+R00297,2025-03-06,Klang,Selangor,Dry Goods,No Promotion,2.0,12.36,0.0,24.72,18.54,80.1,Female,27,Basic,Bangsar,Yes
+R00298,2025-03-29,Petaling Jaya,Selangor,Fresh Produce,No Promotion,2.02,3.32,0.0,6.71,5.03,19.4,Male,44,Silver,Shah Alam,Yes
+R00299,2025-08-07,Shah Alam,Selangor,Dry Goods,Bundle,2.0,20.88,4.18,37.58,31.32,77.6,Male,29,Silver,Shah Alam,No
+R00300,2025-06-09,Cheras,Kuala Lumpur,Dry Goods,No Promotion,3.0,14.46,0.0,43.38,32.54,95.3,Female,32,Silver,Kajang,No
+R00301,2025-11-19,Kepong,Kuala Lumpur,Fresh Produce,No Promotion,2.01,11.17,0.0,22.45,16.84,37.3,Female,33,Silver,Kajang,No
+R00302,2025-12-24,Kajang,Selangor,Beverages,No Promotion,2.0,2.61,0.0,5.22,3.65,133.0,Male,39,Basic,Kajang,Yes
+R00303,2025-01-25,Petaling Jaya,Selangor,Dairy & Eggs,Percentage off,4.0,10.32,8.26,33.02,33.02,44.0,Female,30,Silver,Petaling Jaya,No
+R00304,2025-05-12,Kepong,Kuala Lumpur,Fresh Produce,No Promotion,0.59,5.44,0.0,3.21,2.41,36.1,Female,60,Silver,Kepong,No
+R00305,2025-01-09,Cheras,Kuala Lumpur,Beverages,No Promotion,4.0,6.53,0.0,26.12,18.28,69.6,Male,40,Gold,Klang,Yes
+R00306,2025-11-22,Subang Jaya,Selangor,Dairy & Eggs,Percentage off,4.0,10.7,8.56,34.24,34.24,0.0,Male,44,Basic,Bangsar,Yes
+R00307,2025-11-19,Cheras,Kuala Lumpur,Dry Goods,No Promotion,4.0,25.5,0.0,102.0,76.5,100.3,Male,25,Basic,Cheras,Yes
+R00308,2025-04-14,Bangsar,Kuala Lumpur,Dry Goods,Bundle,5.0,9.81,12.26,36.79,36.79,44.2,Male,33,Basic,Bangsar,No
+R00309,2025-11-08,Klang,Selangor,Beverages,Bundle,4.0,5.2,4.16,16.64,14.56,134.7,Male,25,Silver,Shah Alam,No
+R00310,2025-11-03,Kajang,Selangor,Beverages,No Promotion,5.0,3.18,0.0,15.9,11.13,118.8,Male,63,Gold,Subang Jaya,No
+R00311,2025-03-17,Petaling Jaya,Selangor,Beverages,No Promotion,4.0,7.99,0.0,31.96,22.37,97.6,Female,43,Basic,Petaling Jaya,No
+R00312,2025-02-15,Petaling Jaya,Selangor,Beverages,No Promotion,4.0,4.56,0.0,18.24,12.77,103.3,Female,38,Gold,Petaling Jaya,No
+R00313,2025-10-21,Klang,Selangor,Beverages,No Promotion,5.0,5.44,0.0,27.2,19.04,120.0,Female,39,Basic,Klang,Yes
+R00314,2025-01-31,Bangsar,Kuala Lumpur,Dairy & Eggs,No Promotion,1.0,11.69,0.0,11.69,9.35,55.3,Male,43,Basic,Bangsar,Yes
+R00315,2025-11-20,Subang Jaya,Selangor,Dairy & Eggs,No Promotion,5.0,4.55,0.0,22.75,18.2,6.3,Male,35,Silver,Subang Jaya,Yes
+R00316,2025-02-07,Shah Alam,Selangor,Household,No Promotion,4.0,6.01,0.0,24.04,15.63,43.6,Male,30,Basic,Shah Alam,Yes
+R00317,2025-06-23,Subang Jaya,Selangor,Household,No Promotion,2.0,16.38,0.0,32.76,21.29,64.9,Female,29,Silver,Petaling Jaya,Yes
+R00318,2025-10-24,Kepong,Kuala Lumpur,Household,No Promotion,5.0,22.63,0.0,113.15,73.55,40.1,Male,36,Gold,Kepong,No
+R00319,2025-10-21,Bangsar,Kuala Lumpur,Household,No Promotion,2.0,26.36,0.0,52.72,34.27,80.4,Female,34,Silver,Bangsar,No
+R00320,2025-02-24,Cheras,Kuala Lumpur,Fresh Produce,Percentage off,2.67,6.15,4.11,12.31,12.32,0.0,Female,45,Silver,Cheras,No
+R00321,2025-10-05,Shah Alam,Selangor,Household,No Promotion,2.0,37.83,0.0,75.66,49.18,84.9,Female,43,Basic,Shah Alam,Yes
+R00322,2025-03-10,Kepong,Kuala Lumpur,Dry Goods,No Promotion,3.0,17.69,0.0,53.07,39.8,127.1,Female,74,Silver,Kepong,No
+R00323,2025-07-09,Klang,Selangor,Dairy & Eggs,No Promotion,5.0,7.21,0.0,36.05,28.84,40.4,Female,36,Gold,Klang,Yes
+R00324,2025-02-06,Klang,Selangor,Dry Goods,No Promotion,4.0,5.53,0.0,22.12,16.59,137.1,Female,37,Gold,Klang,No
+R00325,2025-09-01,Bangsar,Kuala Lumpur,Beverages,No Promotion,5.0,4.19,0.0,20.95,14.66,61.6,Male,53,Gold,Bangsar,No
+R00326,2025-06-24,Shah Alam,Selangor,Fresh Produce,No Promotion,0.98,7.48,0.0,7.33,5.5,39.2,Male,18,Gold,Shah Alam,Yes
+R00327,2025-08-09,Subang Jaya,Selangor,Dry Goods,No Promotion,5.0,9.78,0.0,48.9,36.67,114.3,Male,55,Silver,Kepong,No
+R00328,2025-04-20,Subang Jaya,Selangor,Household,No Promotion,3.0,31.05,0.0,93.15,60.55,60.3,Male,44,Gold,Subang Jaya,No
+R00329,2025-06-29,Klang,Selangor,Fresh Produce,No Promotion,1.26,4.37,0.0,5.51,4.13,32.4,Male,37,Silver,Klang,No
+R00330,2025-10-12,Kajang,Selangor,Fresh Produce,Percentage off,1.8,9.52,4.28,12.86,12.85,30.1,Male,50,Gold,Kajang,No
+R00331,2025-11-24,Petaling Jaya,Selangor,Beverages,No Promotion,3.0,9.23,0.0,27.69,19.38,160.7,Male,43,Basic,Petaling Jaya,Yes
+R00332,2025-12-05,Kajang,Selangor,Fresh Produce,No Promotion,0.92,10.24,0.0,9.42,7.07,39.6,Male,39,Silver,Kajang,Yes
+R00333,2025-06-20,Subang Jaya,Selangor,Household,No Promotion,2.0,10.35,0.0,20.7,13.46,74.0,Female,18,Basic,Cheras,Yes
+R00334,2025-02-22,Klang,Selangor,Dairy & Eggs,No Promotion,3.0,10.73,0.0,32.19,25.75,47.3,Female,25,Basic,Klang,No
+R00335,2025-02-17,Cheras,Kuala Lumpur,Household,No Promotion,4.0,24.74,0.0,98.96,64.32,57.0,Male,43,Basic,Cheras,No
+R00336,2025-12-06,Klang,Selangor,Fresh Produce,Bundle,2.67,5.58,3.72,11.18,11.17,5.4,Male,59,Gold,Kepong,No
+R00337,2025-04-23,Petaling Jaya,Selangor,Household,No Promotion,4.0,24.13,0.0,96.52,62.74,50.3,Female,26,Basic,Petaling Jaya,Yes
+R00338,2025-12-29,Subang Jaya,Selangor,Dairy & Eggs,No Promotion,4.0,9.19,0.0,36.76,29.41,14.6,Male,44,Silver,Subang Jaya,Yes
+R00339,2025-03-09,Subang Jaya,Selangor,Fresh Produce,No Promotion,0.69,8.92,0.0,6.15,4.62,21.2,Female,75,Basic,Subang Jaya,Yes
+R00340,2025-12-12,Shah Alam,Selangor,Fresh Produce,Percentage off,2.24,6.13,2.06,11.67,10.3,0.0,Male,40,Basic,Shah Alam,No
+R00341,2025-01-04,Cheras,Kuala Lumpur,Household,No Promotion,1.0,38.53,0.0,38.53,25.04,54.4,Male,26,Silver,Cheras,No
+R00342,2025-09-19,Petaling Jaya,Selangor,Household,No Promotion,3.0,27.8,0.0,83.4,54.21,34.1,Male,46,Basic,Petaling Jaya,No
+R00343,2025-04-04,Cheras,Kuala Lumpur,Household,No Promotion,5.0,17.48,0.0,87.4,56.81,44.4,Male,32,Gold,Cheras,No
+R00344,2025-07-28,Petaling Jaya,Selangor,Dry Goods,No Promotion,3.0,25.95,0.0,77.85,58.39,110.9,Female,24,Basic,Petaling Jaya,No
+R00345,2025-07-10,Bangsar,Kuala Lumpur,Fresh Produce,No Promotion,2.08,4.8,0.0,9.98,7.49,42.2,Male,21,Silver,Bangsar,Yes
+R00346,2025-01-05,Klang,Selangor,Household,Bundle,4.0,29.31,11.72,105.52,76.21,59.3,Male,60,Gold,Subang Jaya,No
+R00347,2025-01-25,Kepong,Kuala Lumpur,Fresh Produce,Bundle,2.36,9.2,3.26,18.45,16.28,0.0,Female,42,Basic,Shah Alam,No
+R00348,2025-05-14,Kajang,Selangor,Dry Goods,Bundle,3.0,6.81,3.06,17.37,15.32,129.0,Male,45,Basic,Kajang,No
+R00349,2025-06-25,Kajang,Selangor,Dry Goods,No Promotion,2.0,15.34,0.0,30.68,23.01,143.6,Female,61,Gold,Kajang,No
+R00350,2025-11-15,Subang Jaya,Selangor,Household,No Promotion,1.0,32.47,0.0,32.47,21.11,45.7,Male,30,Basic,Subang Jaya,No
+R00351,2025-10-04,Klang,Selangor,Dairy & Eggs,No Promotion,4.0,8.29,0.0,33.16,26.53,38.1,Female,56,Silver,Kepong,No
+R00352,2025-12-01,Subang Jaya,Selangor,Beverages,No Promotion,1.0,9.06,0.0,9.06,6.34,90.4,Female,42,Silver,Subang Jaya,Yes
+R00353,2025-01-13,Klang,Selangor,Fresh Produce,No Promotion,0.99,6.56,0.0,6.49,4.87,35.6,Female,18,Silver,Klang,No
+R00354,2025-03-29,Cheras,Kuala Lumpur,Dairy & Eggs,Percentage off,5.0,4.66,2.33,20.97,18.64,8.3,Female,47,Basic,Cheras,Yes
+R00355,2025-06-02,Kajang,Selangor,Fresh Produce,No Promotion,1.32,9.26,0.0,12.22,9.17,35.2,Female,26,Gold,Kajang,No
+R00356,2025-12-30,Petaling Jaya,Selangor,Dairy & Eggs,No Promotion,1.0,8.28,0.0,8.28,6.62,66.0,Female,37,Silver,Petaling Jaya,No
+R00357,2025-11-06,Klang,Selangor,Dairy & Eggs,Percentage off,3.0,9.36,5.62,22.46,22.46,22.5,Female,38,Silver,Klang,No
+R00358,2025-02-14,Petaling Jaya,Selangor,Dry Goods,Bundle,1.0,21.44,4.29,17.15,16.08,130.0,Male,34,Basic,Petaling Jaya,No
+R00359,2025-05-27,Kajang,Selangor,Dairy & Eggs,No Promotion,3.0,7.51,0.0,22.53,18.02,41.1,Female,24,Silver,Klang,No
+R00360,2025-12-08,Klang,Selangor,Dairy & Eggs,No Promotion,1.0,4.24,0.0,4.24,3.39,55.2,Female,28,Gold,Klang,Yes
+R00361,2025-05-09,Petaling Jaya,Selangor,Beverages,No Promotion,3.0,4.77,0.0,14.31,10.02,182.5,Male,44,Silver,Kepong,No
+R00362,2025-06-06,Subang Jaya,Selangor,Household,Percentage off,5.0,23.13,23.13,92.52,75.17,16.1,Male,37,Basic,Subang Jaya,Yes
+R00363,2025-09-13,Shah Alam,Selangor,Dry Goods,Percentage off,4.0,28.67,11.47,103.21,86.01,88.4,Male,42,Basic,Shah Alam,No
+R00364,2025-11-04,Subang Jaya,Selangor,Household,No Promotion,5.0,39.84,0.0,199.2,129.48,23.4,Female,18,Silver,Bangsar,Yes
+R00365,2025-10-23,Kepong,Kuala Lumpur,Fresh Produce,No Promotion,1.61,4.89,0.0,7.87,5.9,14.8,Female,28,Basic,Kepong,No
+R00366,2025-05-16,Kepong,Kuala Lumpur,Dairy & Eggs,No Promotion,1.0,8.0,0.0,8.0,6.4,49.1,Male,38,Silver,Petaling Jaya,No
+R00367,2025-03-02,Subang Jaya,Selangor,Dry Goods,Bundle,1.0,28.01,5.6,22.41,21.01,75.8,Male,34,Basic,Klang,No
+R00368,2025-06-29,Kepong,Kuala Lumpur,Beverages,Percentage off,1.0,3.46,0.86,2.6,2.42,79.4,Male,68,Gold,Kepong,No
+R00369,2025-04-12,Cheras,Kuala Lumpur,Dry Goods,Percentage off,1.0,9.63,2.41,7.22,7.22,69.2,Female,30,Silver,Cheras,No
+R00370,2025-06-26,Kepong,Kuala Lumpur,Dairy & Eggs,No Promotion,5.0,7.45,0.0,37.25,29.8,34.4,Female,35,Silver,Shah Alam,No
+R00371,2025-06-09,Kepong,Kuala Lumpur,Dry Goods,No Promotion,2.0,7.23,0.0,14.46,10.84,122.9,Female,58,Basic,Klang,Yes
+R00372,2025-06-24,Klang,Selangor,Dairy & Eggs,No Promotion,3.0,12.42,0.0,37.26,29.81,46.7,Female,34,Basic,Klang,Yes
+R00373,2025-10-25,Cheras,Kuala Lumpur,Fresh Produce,No Promotion,2.88,5.43,0.0,15.64,11.73,19.6,Male,18,Basic,Cheras,Yes
+R00374,2025-05-24,Klang,Selangor,Beverages,No Promotion,1.0,8.06,0.0,8.06,5.64,117.8,Female,43,Gold,Klang,No
+R00375,2025-08-30,Kepong,Kuala Lumpur,Fresh Produce,Bundle,2.06,9.88,3.05,17.3,15.26,6.3,Male,29,Silver,Kepong,No
+R00376,2025-03-07,Bangsar,Kuala Lumpur,Household,No Promotion,4.0,35.86,0.0,143.44,93.24,33.0,Female,44,Silver,Bangsar,No
+R00377,2025-02-18,Subang Jaya,Selangor,Dry Goods,No Promotion,2.0,6.51,0.0,13.02,9.76,152.2,Female,31,Gold,Subang Jaya,No
+R00378,2025-08-16,Petaling Jaya,Selangor,Beverages,No Promotion,3.0,5.59,0.0,16.77,11.74,127.3,Male,31,Silver,Bangsar,No
+R00379,2025-06-10,Klang,Selangor,Dairy & Eggs,No Promotion,4.0,9.9,0.0,39.6,31.68,26.4,Male,48,Basic,Klang,No
+R00380,2025-01-01,Kepong,Kuala Lumpur,Fresh Produce,Percentage off,2.42,11.68,4.24,24.03,21.2,14.3,Female,44,Basic,Kepong,No
+R00381,2025-09-27,Bangsar,Kuala Lumpur,Fresh Produce,No Promotion,0.8,6.48,0.0,5.18,3.89,44.8,Male,23,Basic,Petaling Jaya,No
+R00382,2025-10-03,Klang,Selangor,Household,No Promotion,4.0,20.04,0.0,80.16,52.1,67.4,Female,34,Basic,Klang,No
+R00383,2025-04-10,Bangsar,Kuala Lumpur,Beverages,No Promotion,4.0,4.37,0.0,17.48,12.24,175.9,Female,23,Basic,Bangsar,Yes
+R00384,2025-02-17,Cheras,Kuala Lumpur,Dairy & Eggs,No Promotion,4.0,5.28,0.0,21.12,16.9,15.6,Female,34,Silver,Kajang,No
+R00385,2025-07-22,Petaling Jaya,Selangor,Dry Goods,No Promotion,1.0,16.46,0.0,16.46,12.34,88.0,Female,48,Silver,Kajang,Yes
+R00386,2025-07-11,Kepong,Kuala Lumpur,Dry Goods,No Promotion,3.0,23.92,0.0,71.76,53.82,133.8,Male,26,Gold,Kepong,No
+R00387,2025-09-15,Kajang,Selangor,Household,No Promotion,4.0,31.84,0.0,127.36,82.78,43.2,Female,51,Gold,Kajang,No
+R00388,2025-10-25,Kepong,Kuala Lumpur,Dry Goods,No Promotion,4.0,28.05,0.0,112.2,84.15,125.1,Male,27,Silver,Kepong,No
+R00389,2025-07-30,Petaling Jaya,Selangor,Beverages,Bundle,3.0,4.87,1.46,13.15,10.23,149.1,Female,46,Basic,Petaling Jaya,No
+R00390,2025-08-11,Bangsar,Kuala Lumpur,Fresh Produce,No Promotion,2.01,7.2,0.0,14.47,10.85,25.6,Female,64,Silver,Cheras,No
+R00391,2025-06-17,Shah Alam,Selangor,Dry Goods,No Promotion,2.0,10.86,0.0,21.72,16.29,124.6,Male,38,Gold,Shah Alam,No
+R00392,2025-09-27,Kepong,Kuala Lumpur,Dairy & Eggs,Bundle,4.0,9.62,5.77,32.71,30.78,0.4,Female,42,Basic,Kepong,Yes
+R00393,2025-01-10,Bangsar,Kuala Lumpur,Fresh Produce,No Promotion,0.97,10.61,0.0,10.29,7.72,50.0,Female,23,Basic,Klang,Yes
+R00394,2025-02-02,Kepong,Kuala Lumpur,Household,Percentage off,3.0,37.35,11.21,100.84,72.83,19.5,Male,25,Basic,Cheras,No
+R00395,2025-09-25,Petaling Jaya,Selangor,Dairy & Eggs,No Promotion,1.0,14.64,0.0,14.64,11.71,61.7,Female,56,Silver,Petaling Jaya,No
+R00396,2025-11-19,Kepong,Kuala Lumpur,Household,No Promotion,5.0,20.24,0.0,101.2,65.78,57.0,Female,57,Gold,Shah Alam,No
+R00397,2025-03-20,Kepong,Kuala Lumpur,Dry Goods,Percentage off,4.0,25.25,20.2,80.8,75.75,79.1,Male,22,Basic,Kepong,Yes
+R00398,2025-10-26,Petaling Jaya,Selangor,Fresh Produce,No Promotion,0.7,11.97,0.0,8.38,6.28,21.4,Female,48,Basic,Petaling Jaya,Yes
+R00399,2025-01-20,Subang Jaya,Selangor,Beverages,No Promotion,1.0,6.2,0.0,6.2,4.34,112.0,Female,24,Basic,Subang Jaya,Yes
+R00400,2025-04-30,Subang Jaya,Selangor,Fresh Produce,No Promotion,0.5,6.17,0.0,3.08,2.31,22.1,Female,34,Basic,Subang Jaya,Yes
+R00401,2025-05-11,Bangsar,Kuala Lumpur,Dairy & Eggs,No Promotion,1.0,9.58,0.0,9.58,7.66,66.4,Male,34,Basic,Bangsar,Yes
+R00402,2025-04-25,Kajang,Selangor,Beverages,No Promotion,2.0,3.62,0.0,7.24,5.07,135.3,Male,53,Gold,Kajang,No
+R00403,2025-05-29,Klang,Selangor,Dairy & Eggs,No Promotion,3.0,14.93,0.0,44.79,35.83,30.4,Male,27,Basic,Klang,Yes
+R00404,2025-05-04,Shah Alam,Selangor,Fresh Produce,Percentage off,0.89,9.59,2.13,6.41,6.4,21.9,Female,38,Silver,Kepong,No
+R00405,2025-10-02,Shah Alam,Selangor,Dairy & Eggs,No Promotion,1.0,6.02,0.0,6.02,4.82,31.6,Male,23,Gold,Shah Alam,No
+R00406,2025-05-11,Bangsar,Kuala Lumpur,Dairy & Eggs,Bundle,3.0,14.52,10.89,32.67,34.85,8.5,Male,19,Basic,Bangsar,No
+R00407,2025-03-25,Subang Jaya,Selangor,Dry Goods,Percentage off,2.0,16.76,5.03,28.49,25.14,134.5,Male,30,Basic,Subang Jaya,Yes
+R00408,2025-08-16,Subang Jaya,Selangor,Fresh Produce,No Promotion,1.86,9.77,0.0,18.17,13.63,25.5,Female,41,Silver,Subang Jaya,Yes
+R00409,2025-05-10,Petaling Jaya,Selangor,Dry Goods,Bundle,1.0,10.07,1.01,9.06,7.55,132.3,Male,51,Silver,Petaling Jaya,No
+R00410,2025-11-07,Kajang,Selangor,Dry Goods,Percentage off,5.0,29.74,14.87,133.83,111.52,70.4,Male,27,Gold,Cheras,No
+R00411,2025-06-01,Cheras,Kuala Lumpur,Fresh Produce,Percentage off,2.17,7.94,4.31,12.92,12.92,17.5,Male,47,Basic,Cheras,Yes
+R00412,2025-12-25,Kajang,Selangor,Fresh Produce,Bundle,1.72,7.23,1.24,11.2,9.33,3.0,Female,48,Basic,Bangsar,No
+R00413,2025-05-05,Kepong,Kuala Lumpur,Dry Goods,No Promotion,3.0,26.44,0.0,79.32,59.49,132.0,Female,48,Gold,Kepong,No
+R00414,2025-04-21,Subang Jaya,Selangor,Household,No Promotion,2.0,6.58,0.0,13.16,8.55,52.9,Male,36,Silver,Shah Alam,No
+R00415,2025-01-24,Kepong,Kuala Lumpur,Dry Goods,Percentage off,2.0,14.62,5.85,23.39,21.93,83.0,Female,48,Gold,Bangsar,No
+R00416,2025-09-04,Klang,Selangor,Beverages,No Promotion,2.0,9.33,0.0,18.66,13.06,124.3,Female,42,Gold,Klang,Yes
+R00417,2025-01-20,Kajang,Selangor,Dairy & Eggs,No Promotion,3.0,7.1,0.0,21.3,17.04,22.4,Female,54,Gold,Kajang,No
+R00418,2025-06-29,Klang,Selangor,Beverages,No Promotion,2.0,8.93,0.0,17.86,12.5,102.5,Female,53,Gold,Klang,Yes
+R00419,2025-01-15,Bangsar,Kuala Lumpur,Fresh Produce,Percentage off,1.91,9.86,3.77,15.06,14.12,5.6,Male,36,Basic,Petaling Jaya,No
+R00420,2025-12-07,Subang Jaya,Selangor,Beverages,No Promotion,4.0,3.28,0.0,13.12,9.18,123.3,Male,44,Silver,Subang Jaya,No
+R00421,2025-03-13,Kajang,Selangor,Beverages,Bundle,4.0,4.22,3.38,13.5,11.82,148.1,Male,38,Gold,Kajang,No
+R00422,2025-08-17,Petaling Jaya,Selangor,Fresh Produce,No Promotion,0.6,6.32,0.0,3.79,2.84,32.3,Female,27,Silver,Petaling Jaya,No
+R00423,2025-03-27,Subang Jaya,Selangor,Fresh Produce,Percentage off,0.65,9.98,1.62,4.87,4.87,15.2,Male,45,Gold,Subang Jaya,No
+R00424,2025-05-24,Bangsar,Kuala Lumpur,Fresh Produce,Percentage off,2.89,11.58,5.02,28.45,25.1,0.0,Female,47,Silver,Kajang,No
+R00425,2025-06-05,Petaling Jaya,Selangor,Dry Goods,No Promotion,2.0,11.01,0.0,22.02,16.52,66.4,Female,34,Silver,Petaling Jaya,Yes
+R00426,2025-06-14,Shah Alam,Selangor,Fresh Produce,No Promotion,2.32,5.95,0.0,13.8,10.35,10.3,Male,36,Basic,Shah Alam,Yes
+R00427,2025-08-19,Klang,Selangor,Dry Goods,No Promotion,3.0,17.03,0.0,51.09,38.32,107.2,Male,43,Gold,Klang,No
+R00428,2025-08-12,Kepong,Kuala Lumpur,Beverages,No Promotion,5.0,4.02,0.0,20.1,14.07,105.0,Female,33,Gold,Kajang,No
+R00429,2025-06-18,Bangsar,Kuala Lumpur,Fresh Produce,Percentage off,1.64,7.73,3.17,9.51,9.51,29.2,Male,38,Gold,Bangsar,No
+R00430,2025-06-02,Petaling Jaya,Selangor,Dairy & Eggs,No Promotion,1.0,5.41,0.0,5.41,4.33,58.3,Male,34,Basic,Petaling Jaya,Yes
+R00431,2025-11-15,Kepong,Kuala Lumpur,Dry Goods,No Promotion,5.0,13.11,0.0,65.55,49.16,115.0,Female,37,Basic,Kepong,Yes
+R00432,2025-05-21,Cheras,Kuala Lumpur,Dairy & Eggs,Percentage off,2.0,7.54,3.02,12.06,12.06,48.4,Female,38,Basic,Shah Alam,No
+R00433,2025-08-11,Shah Alam,Selangor,Beverages,No Promotion,3.0,2.43,0.0,7.29,5.1,123.4,Female,33,Gold,Shah Alam,No
+R00434,2025-09-03,Subang Jaya,Selangor,Dairy & Eggs,No Promotion,3.0,12.67,0.0,38.01,30.41,21.3,Male,47,Gold,Petaling Jaya,No
+R00435,2025-07-18,Klang,Selangor,Fresh Produce,No Promotion,0.91,9.21,0.0,8.38,6.29,19.9,Male,51,Basic,Klang,Yes
+R00436,2025-01-29,Bangsar,Kuala Lumpur,Beverages,No Promotion,4.0,8.1,0.0,32.4,22.68,123.9,Female,18,Basic,Shah Alam,No
+R00437,2025-04-02,Kajang,Selangor,Beverages,No Promotion,1.0,3.71,0.0,3.71,2.6,92.1,Female,52,Silver,Kajang,No
+R00438,2025-04-08,Petaling Jaya,Selangor,Dairy & Eggs,No Promotion,5.0,9.11,0.0,45.55,36.44,17.9,Male,36,Silver,Shah Alam,No
+R00439,2025-08-01,Kajang,Selangor,Household,No Promotion,5.0,36.4,0.0,182.0,118.3,63.4,Male,33,Silver,Kajang,Yes
+R00440,2025-06-29,Kepong,Kuala Lumpur,Fresh Produce,Percentage off,1.39,7.7,1.61,9.09,8.03,27.7,Female,29,Basic,Kepong,No
+R00441,2025-06-20,Klang,Selangor,Fresh Produce,No Promotion,1.82,7.75,0.0,14.1,10.58,25.6,Male,34,Silver,Kepong,No
+R00442,2025-03-12,Kajang,Selangor,Fresh Produce,No Promotion,0.85,3.19,0.0,2.71,2.03,32.3,Male,53,Silver,Kajang,No
+R00443,2025-09-16,Shah Alam,Selangor,Beverages,No Promotion,5.0,4.61,0.0,23.05,16.13,126.7,Male,45,Basic,Shah Alam,Yes
+R00444,2025-10-25,Subang Jaya,Selangor,Beverages,No Promotion,1.0,9.69,0.0,9.69,6.78,182.1,Female,18,Silver,Kepong,No
+R00445,2025-02-05,Cheras,Kuala Lumpur,Dairy & Eggs,No Promotion,5.0,5.55,0.0,27.75,22.2,36.2,Male,47,Basic,Bangsar,No
+R00446,2025-01-04,Petaling Jaya,Selangor,Dairy & Eggs,No Promotion,2.0,6.76,0.0,13.52,10.82,25.4,Male,28,Gold,Petaling Jaya,No
+R00447,2025-05-17,Bangsar,Kuala Lumpur,Beverages,Bundle,3.0,8.6,2.58,23.22,18.06,120.1,Male,28,Basic,Bangsar,No
+R00448,2025-08-15,Kajang,Selangor,Dairy & Eggs,No Promotion,1.0,8.57,0.0,8.57,6.86,68.5,Female,33,Basic,Kajang,Yes
+R00449,2025-12-13,Klang,Selangor,Fresh Produce,Bundle,2.98,10.8,3.22,28.96,24.14,8.2,Male,32,Silver,Klang,No
+R00450,2025-02-26,Kajang,Selangor,Fresh Produce,No Promotion,2.96,10.8,0.0,31.97,23.98,26.9,Female,40,Silver,Kajang,No
+R00451,2025-02-23,Kajang,Selangor,Fresh Produce,No Promotion,1.6,3.25,0.0,5.2,3.9,28.3,Female,30,Basic,Shah Alam,Yes
+R00452,2025-07-06,Bangsar,Kuala Lumpur,Dairy & Eggs,No Promotion,4.0,14.59,0.0,58.36,46.69,33.9,Male,36,Basic,Bangsar,Yes
+R00453,2025-04-09,Cheras,Kuala Lumpur,Beverages,No Promotion,1.0,5.79,0.0,5.79,4.05,186.3,Male,32,Basic,Cheras,Yes
+R00454,2025-04-25,Petaling Jaya,Selangor,Dry Goods,No Promotion,2.0,27.74,0.0,55.48,41.61,92.4,Male,36,Gold,Petaling Jaya,Yes
+R00455,2025-05-10,Petaling Jaya,Selangor,Dairy & Eggs,No Promotion,5.0,6.57,0.0,32.85,26.28,49.3,Female,33,Basic,Petaling Jaya,No
+R00456,2025-09-05,Klang,Selangor,Fresh Produce,No Promotion,0.52,8.84,0.0,4.6,3.45,33.2,Male,39,Basic,Klang,Yes
+R00457,2025-09-20,Petaling Jaya,Selangor,Beverages,Bundle,2.0,4.8,2.4,7.2,6.72,118.1,Female,39,Gold,Bangsar,No
+R00458,2025-04-26,Kajang,Selangor,Beverages,No Promotion,5.0,5.35,0.0,26.75,18.72,118.5,Female,46,Basic,Kajang,Yes
+R00459,2025-03-27,Klang,Selangor,Beverages,No Promotion,1.0,5.2,0.0,5.2,3.64,137.3,Male,42,Basic,Klang,Yes
+R00460,2025-09-30,Bangsar,Kuala Lumpur,Household,No Promotion,3.0,23.36,0.0,70.08,45.55,48.7,Female,36,Gold,Bangsar,Yes
+R00461,2025-04-17,Kepong,Kuala Lumpur,Household,No Promotion,1.0,8.13,0.0,8.13,5.28,69.3,Female,32,Silver,Kepong,No
+R00462,2025-06-16,Cheras,Kuala Lumpur,Beverages,No Promotion,1.0,8.52,0.0,8.52,5.96,111.0,Male,42,Basic,Cheras,Yes
+R00463,2025-09-24,Klang,Selangor,Dry Goods,No Promotion,5.0,21.19,0.0,105.95,79.46,103.8,Male,41,Silver,Klang,Yes
+R00464,2025-08-04,Bangsar,Kuala Lumpur,Dry Goods,No Promotion,4.0,14.36,0.0,57.44,43.08,126.7,Female,46,Silver,Kajang,Yes
+R00465,2025-01-13,Bangsar,Kuala Lumpur,Fresh Produce,No Promotion,0.59,3.68,0.0,2.17,1.63,34.8,Female,35,Gold,Shah Alam,No
+R00466,2025-07-12,Bangsar,Kuala Lumpur,Beverages,No Promotion,5.0,7.85,0.0,39.25,27.48,66.8,Female,33,Silver,Bangsar,No
+R00467,2025-03-26,Kepong,Kuala Lumpur,Household,No Promotion,2.0,31.31,0.0,62.62,40.7,92.4,Male,52,Silver,Petaling Jaya,No
+R00468,2025-05-01,Bangsar,Kuala Lumpur,Beverages,No Promotion,2.0,6.96,0.0,13.92,9.74,138.2,Male,39,Silver,Bangsar,Yes
+R00469,2025-09-25,Subang Jaya,Selangor,Household,No Promotion,1.0,27.81,0.0,27.81,18.08,48.0,Male,37,Gold,Subang Jaya,No
+R00470,2025-02-10,Shah Alam,Selangor,Beverages,No Promotion,1.0,2.99,0.0,2.99,2.09,85.3,Female,30,Silver,Shah Alam,No
+R00471,2025-04-27,Petaling Jaya,Selangor,Household,Bundle,4.0,21.97,13.18,74.7,57.12,38.1,Female,49,Gold,Petaling Jaya,No
+R00472,2025-02-07,Kajang,Selangor,Beverages,No Promotion,3.0,9.52,0.0,28.56,19.99,106.2,Female,53,Gold,Bangsar,Yes
+R00473,2025-08-05,Bangsar,Kuala Lumpur,Dry Goods,Percentage off,5.0,25.61,25.61,102.44,96.04,44.9,Male,26,Silver,Bangsar,Yes
+R00474,2025-06-16,Kepong,Kuala Lumpur,Dairy & Eggs,No Promotion,5.0,7.44,0.0,37.2,29.76,9.8,Female,46,Basic,Kepong,No
+R00475,2025-04-24,Kajang,Selangor,Dry Goods,No Promotion,2.0,25.53,0.0,51.06,38.3,98.1,Female,36,Basic,Kajang,Yes
+R00476,2025-08-03,Shah Alam,Selangor,Dry Goods,No Promotion,3.0,17.61,0.0,52.83,39.62,122.6,Female,22,Silver,Shah Alam,Yes
+R00477,2025-11-18,Petaling Jaya,Selangor,Dairy & Eggs,Percentage off,2.0,4.3,1.72,6.88,6.88,52.3,Male,44,Basic,Petaling Jaya,No
+R00478,2025-10-06,Kajang,Selangor,Beverages,No Promotion,3.0,4.25,0.0,12.75,8.92,132.0,Male,39,Gold,Kajang,No
+R00479,2025-10-06,Kajang,Selangor,Beverages,No Promotion,3.0,6.66,0.0,19.98,13.99,140.0,Female,40,Silver,Kajang,Yes
+R00480,2025-10-13,Bangsar,Kuala Lumpur,Beverages,No Promotion,2.0,6.56,0.0,13.12,9.18,90.6,Male,36,Basic,Cheras,Yes
+R00481,2025-01-20,Kajang,Selangor,Fresh Produce,No Promotion,2.08,4.74,0.0,9.86,7.39,14.5,Female,38,Basic,Kajang,Yes
+R00482,2025-07-19,Shah Alam,Selangor,Household,No Promotion,1.0,20.67,0.0,20.67,13.44,88.8,Female,26,Silver,Bangsar,No
+R00483,2025-06-25,Petaling Jaya,Selangor,Fresh Produce,No Promotion,1.52,4.55,0.0,6.92,5.19,22.9,Female,32,Silver,Bangsar,Yes
+R00484,2025-11-09,Shah Alam,Selangor,Dairy & Eggs,No Promotion,4.0,12.54,0.0,50.16,40.13,27.5,Female,27,Silver,Shah Alam,Yes
+R00485,2025-12-04,Kepong,Kuala Lumpur,Dry Goods,Bundle,1.0,22.87,2.29,20.58,17.15,85.0,Female,70,Gold,Shah Alam,No
+R00486,2025-08-29,Kajang,Selangor,Fresh Produce,No Promotion,1.38,10.15,0.0,14.01,10.51,16.1,Female,42,Silver,Kajang,No
+R00487,2025-07-16,Cheras,Kuala Lumpur,Household,No Promotion,2.0,7.85,0.0,15.7,10.2,38.4,Female,41,Basic,Cheras,Yes
+R00488,2025-06-09,Klang,Selangor,Fresh Produce,No Promotion,0.53,11.92,0.0,6.32,4.74,33.6,Female,37,Basic,Klang,No
+R00489,2025-10-05,Petaling Jaya,Selangor,Fresh Produce,Percentage off,1.09,10.51,1.72,9.74,8.59,18.6,Female,18,Gold,Bangsar,Yes
+R00490,2025-09-24,Bangsar,Kuala Lumpur,Household,No Promotion,2.0,30.07,0.0,60.14,39.09,79.3,Female,38,Silver,Bangsar,No
+R00491,2025-12-01,Shah Alam,Selangor,Dairy & Eggs,No Promotion,3.0,8.94,0.0,26.82,21.46,30.5,Female,45,Basic,Shah Alam,Yes
+R00492,2025-02-01,Kajang,Selangor,Fresh Produce,Percentage off,2.81,6.13,2.58,14.65,12.92,7.0,Female,38,Basic,Kajang,No
+R00493,2025-04-11,Shah Alam,Selangor,Fresh Produce,No Promotion,2.3,8.19,0.0,18.84,14.13,18.2,Female,48,Gold,Shah Alam,No
+R00494,2025-06-30,Kajang,Selangor,Dry Goods,No Promotion,2.0,24.42,0.0,48.84,36.63,108.3,Male,21,Basic,Kajang,Yes
+R00495,2025-10-15,Shah Alam,Selangor,Dry Goods,No Promotion,3.0,21.08,0.0,63.24,47.43,94.8,Female,64,Gold,Petaling Jaya,No
+R00496,2025-10-26,Bangsar,Kuala Lumpur,Fresh Produce,Bundle,1.67,10.27,4.29,12.86,12.86,27.7,Female,24,Basic,Bangsar,No
+R00497,2025-01-11,Kajang,Selangor,Household,No Promotion,4.0,19.81,0.0,79.24,51.51,64.3,Male,38,Basic,Kajang,Yes
+R00498,2025-05-22,Petaling Jaya,Selangor,Beverages,No Promotion,5.0,8.23,0.0,41.15,28.81,152.5,Male,36,Basic,Petaling Jaya,No
+R00499,2025-03-23,Cheras,Kuala Lumpur,Fresh Produce,No Promotion,1.94,3.19,0.0,6.19,4.64,39.8,Female,62,Basic,Cheras,No
+R00500,2025-12-28,Kepong,Kuala Lumpur,Household,No Promotion,4.0,21.91,0.0,87.64,56.97,51.5,Male,42,Silver,Kepong,Yes
+R00501,2025-11-07,Kajang,Selangor,Fresh Produce,No Promotion,1.75,11.57,0.0,20.25,15.19,33.0,Female,40,Basic,Kajang,Yes
+R00502,2025-12-14,Cheras,Kuala Lumpur,Beverages,No Promotion,1.0,8.6,0.0,8.6,6.02,192.3,Male,26,Silver,Cheras,Yes
+R00503,2025-05-08,Kepong,Kuala Lumpur,Dry Goods,No Promotion,4.0,21.71,0.0,86.84,65.13,99.3,Male,38,Basic,Kepong,Yes
+R00504,2025-12-28,Cheras,Kuala Lumpur,Fresh Produce,No Promotion,1.17,8.51,0.0,9.96,7.47,29.2,Female,58,Basic,Kajang,No
+R00505,2025-09-09,Petaling Jaya,Selangor,Beverages,No Promotion,1.0,2.95,0.0,2.95,2.06,86.0,Male,31,Silver,Cheras,No
+R00506,2025-04-11,Kepong,Kuala Lumpur,Dry Goods,No Promotion,1.0,26.91,0.0,26.91,20.18,115.3,Male,23,Basic,Kepong,No
+R00507,2025-12-30,Petaling Jaya,Selangor,Household,No Promotion,5.0,13.29,0.0,66.45,43.19,57.0,Male,46,Basic,Petaling Jaya,No
+R00508,2025-08-27,Klang,Selangor,Household,No Promotion,3.0,38.69,0.0,116.07,75.45,74.2,Male,30,Gold,Klang,No
+R00509,2025-02-06,Subang Jaya,Selangor,Beverages,Percentage off,2.0,8.15,4.08,12.22,11.41,101.4,Male,47,Silver,Subang Jaya,Yes
+R00510,2025-06-21,Bangsar,Kuala Lumpur,Dairy & Eggs,No Promotion,4.0,10.16,0.0,40.64,32.51,16.3,Male,20,Basic,Shah Alam,Yes
+R00511,2025-10-28,Cheras,Kuala Lumpur,Fresh Produce,Percentage off,1.88,6.66,2.5,10.02,9.39,14.1,Male,27,Basic,Subang Jaya,Yes
+R00512,2025-07-08,Bangsar,Kuala Lumpur,Household,No Promotion,5.0,24.58,0.0,122.9,79.88,73.5,Female,39,Silver,Bangsar,No
+R00513,2025-05-30,Bangsar,Kuala Lumpur,Dry Goods,No Promotion,2.0,25.73,0.0,51.46,38.6,118.4,Female,26,Basic,Bangsar,Yes
+R00514,2025-09-10,Kajang,Selangor,Fresh Produce,No Promotion,1.09,9.26,0.0,10.09,7.57,20.4,Male,18,Basic,Kajang,Yes
+R00515,2025-04-25,Subang Jaya,Selangor,Beverages,No Promotion,3.0,9.07,0.0,27.21,19.05,105.4,Female,47,Basic,Subang Jaya,No
+R00516,2025-07-27,Shah Alam,Selangor,Dry Goods,No Promotion,5.0,15.35,0.0,76.75,57.56,71.0,Female,47,Basic,Shah Alam,No
+R00517,2025-08-12,Shah Alam,Selangor,Fresh Produce,No Promotion,2.08,5.78,0.0,12.02,9.02,43.3,Male,62,Silver,Shah Alam,Yes
+R00518,2025-04-09,Kepong,Kuala Lumpur,Fresh Produce,No Promotion,2.16,8.95,0.0,19.33,14.5,20.2,Female,57,Basic,Kepong,Yes
+R00519,2025-07-31,Subang Jaya,Selangor,Beverages,No Promotion,2.0,4.21,0.0,8.42,5.89,120.6,Female,34,Basic,Bangsar,Yes
+R00520,2025-09-14,Shah Alam,Selangor,Dry Goods,Percentage off,4.0,26.67,21.34,85.34,80.01,62.8,Female,39,Silver,Shah Alam,No
+R00521,2025-04-04,Cheras,Kuala Lumpur,Dry Goods,No Promotion,2.0,25.32,0.0,50.64,37.98,73.1,Female,34,Gold,Kajang,No
+R00522,2025-09-24,Klang,Selangor,Fresh Produce,No Promotion,0.8,3.01,0.0,2.41,1.81,36.1,Female,53,Silver,Subang Jaya,No
+R00523,2025-02-24,Cheras,Kuala Lumpur,Beverages,No Promotion,5.0,5.54,0.0,27.7,19.39,142.5,Female,56,Basic,Kajang,No
+R00524,2025-12-26,Cheras,Kuala Lumpur,Dry Goods,No Promotion,2.0,8.79,0.0,17.58,13.18,137.4,Male,32,Basic,Cheras,No
+R00525,2025-01-24,Shah Alam,Selangor,Beverages,No Promotion,4.0,7.67,0.0,30.68,21.48,76.1,Male,20,Basic,Shah Alam,Yes
+R00526,2025-02-17,Petaling Jaya,Selangor,Fresh Produce,No Promotion,1.04,4.11,0.0,4.27,3.21,48.8,Female,29,Silver,Petaling Jaya,No
+R00527,2025-09-16,Kajang,Selangor,Beverages,No Promotion,1.0,7.72,0.0,7.72,5.4,134.1,Male,37,Gold,Kajang,No
+R00528,2025-12-10,Kajang,Selangor,Beverages,No Promotion,2.0,7.72,0.0,15.44,10.81,132.0,Female,30,Silver,Kajang,No
+R00529,2025-03-08,Kajang,Selangor,Dry Goods,No Promotion,1.0,24.29,0.0,24.29,18.22,141.9,Male,44,Gold,Subang Jaya,No
+R00530,2025-10-08,Bangsar,Kuala Lumpur,Dairy & Eggs,No Promotion,5.0,10.59,0.0,52.95,42.36,52.6,Female,34,Silver,Bangsar,Yes
+R00531,2025-03-30,Subang Jaya,Selangor,Dry Goods,No Promotion,1.0,15.46,0.0,15.46,11.6,114.0,Female,39,Silver,Subang Jaya,No
+R00532,2025-07-19,Bangsar,Kuala Lumpur,Household,No Promotion,1.0,34.03,0.0,34.03,22.12,72.6,Female,63,Basic,Bangsar,No
+R00533,2025-03-11,Petaling Jaya,Selangor,Dairy & Eggs,No Promotion,4.0,13.7,0.0,54.8,43.84,32.5,Female,41,Silver,Petaling Jaya,No
+R00534,2025-12-26,Cheras,Kuala Lumpur,Dairy & Eggs,No Promotion,4.0,13.78,0.0,55.12,44.1,26.3,Male,50,Gold,Kepong,No
+R00535,2025-12-25,Bangsar,Kuala Lumpur,Beverages,No Promotion,4.0,7.07,0.0,28.28,19.8,91.1,Female,54,Basic,Bangsar,No
+R00536,2025-04-03,Cheras,Kuala Lumpur,Dairy & Eggs,No Promotion,1.0,13.16,0.0,13.16,10.53,49.0,Male,18,Gold,Cheras,No
+R00537,2025-02-10,Petaling Jaya,Selangor,Dry Goods,No Promotion,3.0,21.65,0.0,64.95,48.71,92.7,Male,38,Basic,Petaling Jaya,No
+R00538,2025-05-31,Cheras,Kuala Lumpur,Dairy & Eggs,Bundle,3.0,13.85,8.31,33.24,33.24,5.1,Female,37,Silver,Cheras,No
+R00539,2025-02-11,Bangsar,Kuala Lumpur,Fresh Produce,No Promotion,2.3,11.48,0.0,26.4,19.8,30.7,Male,36,Silver,Bangsar,No
+R00540,2025-06-16,Petaling Jaya,Selangor,Household,No Promotion,4.0,19.14,0.0,76.56,49.76,65.6,Male,47,Basic,Shah Alam,No
+R00541,2025-02-14,Bangsar,Kuala Lumpur,Household,No Promotion,1.0,11.67,0.0,11.67,7.59,79.4,Male,46,Gold,Petaling Jaya,No
+R00542,2025-05-28,Subang Jaya,Selangor,Dairy & Eggs,No Promotion,1.0,8.37,0.0,8.37,6.7,55.5,Female,29,Basic,Subang Jaya,No
+R00543,2025-10-19,Kepong,Kuala Lumpur,Dairy & Eggs,No Promotion,5.0,12.8,0.0,64.0,51.2,40.9,Male,22,Silver,Kepong,No
+R00544,2025-06-30,Subang Jaya,Selangor,Beverages,No Promotion,1.0,2.5,0.0,2.5,1.75,192.9,Female,36,Silver,Subang Jaya,Yes
+R00545,2025-06-29,Klang,Selangor,Beverages,Percentage off,1.0,3.64,0.91,2.73,2.55,72.6,Male,58,Basic,Klang,No
+R00546,2025-05-09,Kajang,Selangor,Household,No Promotion,3.0,12.33,0.0,36.99,24.04,50.2,Female,44,Gold,Kajang,No
+R00547,2025-05-04,Bangsar,Kuala Lumpur,Dairy & Eggs,No Promotion,4.0,10.85,0.0,43.4,34.72,31.7,Female,28,Silver,Bangsar,No
+R00548,2025-09-16,Subang Jaya,Selangor,Fresh Produce,Bundle,1.5,7.47,1.12,10.09,8.4,27.6,Female,31,Basic,Subang Jaya,No
+R00549,2025-04-29,Subang Jaya,Selangor,Household,No Promotion,2.0,12.28,0.0,24.56,15.96,95.9,Male,37,Basic,Subang Jaya,Yes
+R00550,2025-05-31,Kajang,Selangor,Fresh Produce,No Promotion,0.86,10.04,0.0,8.63,6.48,47.3,Male,37,Basic,Kepong,Yes
+R00551,2025-08-09,Petaling Jaya,Selangor,Household,Percentage off,4.0,32.29,12.92,116.24,83.95,26.5,Female,47,Silver,Kajang,No
+R00552,2025-06-07,Kajang,Selangor,Dairy & Eggs,No Promotion,1.0,5.99,0.0,5.99,4.79,50.6,Female,41,Silver,Kajang,No
+R00553,2025-01-01,Shah Alam,Selangor,Fresh Produce,No Promotion,2.37,9.27,0.0,21.97,16.48,17.2,Female,21,Basic,Shah Alam,No
+R00554,2025-05-15,Kepong,Kuala Lumpur,Fresh Produce,No Promotion,2.39,11.11,0.0,26.55,19.91,24.0,Male,53,Basic,Kepong,No
+R00555,2025-05-01,Petaling Jaya,Selangor,Beverages,No Promotion,4.0,3.45,0.0,13.8,9.66,88.5,Female,37,Gold,Subang Jaya,No
+R00556,2025-11-24,Kepong,Kuala Lumpur,Dry Goods,No Promotion,2.0,25.72,0.0,51.44,38.58,136.9,Female,23,Silver,Kepong,No
+R00557,2025-10-20,Klang,Selangor,Beverages,No Promotion,5.0,9.29,0.0,46.45,32.51,150.6,Female,33,Silver,Klang,Yes
+R00558,2025-07-19,Petaling Jaya,Selangor,Fresh Produce,Percentage off,1.14,6.4,1.82,5.48,5.47,9.4,Female,25,Gold,Petaling Jaya,No
+R00559,2025-07-31,Petaling Jaya,Selangor,Dry Goods,No Promotion,5.0,10.54,0.0,52.7,39.52,113.9,Male,58,Basic,Petaling Jaya,No
+R00560,2025-03-02,Subang Jaya,Selangor,Fresh Produce,No Promotion,2.49,11.8,0.0,29.38,22.04,20.2,Female,45,Silver,Subang Jaya,No
+R00561,2025-03-31,Kajang,Selangor,Beverages,No Promotion,5.0,7.64,0.0,38.2,26.74,106.2,Female,21,Basic,Bangsar,No
+R00562,2025-02-22,Petaling Jaya,Selangor,Fresh Produce,No Promotion,1.34,5.51,0.0,7.38,5.54,20.1,Male,35,Silver,Cheras,Yes
+R00563,2025-05-23,Cheras,Kuala Lumpur,Dry Goods,No Promotion,3.0,11.83,0.0,35.49,26.62,77.1,Female,29,Basic,Cheras,Yes
+R00564,2025-08-11,Shah Alam,Selangor,Fresh Produce,Percentage off,1.24,8.45,2.62,7.86,7.86,11.1,Male,39,Basic,Shah Alam,No
+R00565,2025-11-11,Kepong,Kuala Lumpur,Fresh Produce,No Promotion,2.33,3.75,0.0,8.74,6.55,27.5,Female,18,Silver,Kepong,No
+R00566,2025-04-27,Klang,Selangor,Dairy & Eggs,Bundle,5.0,12.3,12.3,49.2,49.2,6.4,Male,44,Silver,Kajang,No
+R00567,2025-11-15,Kepong,Kuala Lumpur,Dry Goods,No Promotion,5.0,15.66,0.0,78.3,58.72,90.1,Male,40,Silver,Petaling Jaya,Yes
+R00568,2025-02-22,Kajang,Selangor,Beverages,Bundle,3.0,8.49,5.09,20.38,17.83,112.6,Male,49,Basic,Kajang,Yes
+R00569,2025-07-11,Klang,Selangor,Beverages,No Promotion,1.0,2.32,0.0,2.32,1.62,143.8,Male,50,Gold,Kajang,Yes
+R00570,2025-10-16,Cheras,Kuala Lumpur,Fresh Produce,No Promotion,1.26,3.57,0.0,4.5,3.37,43.2,Male,39,Gold,Cheras,Yes
+R00571,2025-04-25,Bangsar,Kuala Lumpur,Dairy & Eggs,No Promotion,3.0,7.97,0.0,23.91,19.13,40.6,Female,40,Basic,Bangsar,No
+R00572,2025-09-03,Kepong,Kuala Lumpur,Household,No Promotion,1.0,30.65,0.0,30.65,19.92,65.2,Female,41,Silver,Kepong,No
+R00573,2025-02-03,Bangsar,Kuala Lumpur,Dairy & Eggs,No Promotion,1.0,4.44,0.0,4.44,3.55,41.2,Male,18,Silver,Bangsar,No
+R00574,2025-02-24,Klang,Selangor,Dairy & Eggs,No Promotion,3.0,9.75,0.0,29.25,23.4,43.3,Female,42,Gold,Petaling Jaya,No
+R00575,2025-08-18,Cheras,Kuala Lumpur,Fresh Produce,No Promotion,1.78,7.97,0.0,14.19,10.64,21.0,Female,41,Silver,Cheras,No
+R00576,2025-01-10,Bangsar,Kuala Lumpur,Household,No Promotion,4.0,29.54,0.0,118.16,76.8,48.8,Male,44,Basic,Bangsar,Yes
+R00577,2025-10-13,Petaling Jaya,Selangor,Fresh Produce,Percentage off,1.86,7.75,3.6,10.82,10.81,14.1,Male,29,Gold,Petaling Jaya,No
+R00578,2025-03-09,Kepong,Kuala Lumpur,Dry Goods,No Promotion,3.0,18.56,0.0,55.68,41.76,115.7,Female,54,Silver,Kepong,No
+R00579,2025-09-29,Cheras,Kuala Lumpur,Beverages,No Promotion,1.0,6.62,0.0,6.62,4.63,120.4,Male,18,Basic,Cheras,Yes
+R00580,2025-08-18,Kajang,Selangor,Dairy & Eggs,No Promotion,4.0,8.2,0.0,32.8,26.24,49.3,Male,36,Basic,Shah Alam,No
+R00581,2025-10-16,Kajang,Selangor,Beverages,No Promotion,2.0,3.22,0.0,6.44,4.51,137.9,Male,52,Gold,Kajang,Yes
+R00582,2025-03-31,Petaling Jaya,Selangor,Dry Goods,No Promotion,3.0,27.93,0.0,83.79,62.84,79.4,Female,47,Gold,Cheras,No
+R00583,2025-07-11,Bangsar,Kuala Lumpur,Beverages,No Promotion,2.0,8.19,0.0,16.38,11.47,87.1,Male,41,Silver,Bangsar,No
+R00584,2025-10-20,Cheras,Kuala Lumpur,Dairy & Eggs,Percentage off,2.0,5.27,1.58,8.96,8.43,18.6,Male,37,Basic,Cheras,Yes
+R00585,2025-04-05,Subang Jaya,Selangor,Fresh Produce,No Promotion,1.42,4.65,0.0,6.6,4.95,32.3,Male,39,Silver,Kajang,Yes
+R00586,2025-02-28,Kepong,Kuala Lumpur,Fresh Produce,No Promotion,2.38,6.98,0.0,16.61,12.46,12.8,Male,49,Silver,Kepong,No
+R00587,2025-10-26,Subang Jaya,Selangor,Dairy & Eggs,No Promotion,5.0,7.58,0.0,37.9,30.32,24.9,Female,26,Silver,Subang Jaya,No
+R00588,2025-07-01,Kepong,Kuala Lumpur,Dairy & Eggs,No Promotion,4.0,7.51,0.0,30.04,24.03,57.4,Male,29,Basic,Kepong,Yes
+R00589,2025-02-28,Petaling Jaya,Selangor,Fresh Produce,No Promotion,2.83,7.74,0.0,21.9,16.43,14.9,Male,43,Basic,Petaling Jaya,Yes
+R00590,2025-07-08,Shah Alam,Selangor,Fresh Produce,No Promotion,1.26,4.84,0.0,6.1,4.57,47.4,Male,55,Gold,Shah Alam,No
+R00591,2025-08-18,Cheras,Kuala Lumpur,Fresh Produce,Percentage off,2.51,11.52,5.78,23.14,21.69,22.4,Female,33,Basic,Cheras,No
+R00592,2025-08-21,Klang,Selangor,Dry Goods,No Promotion,2.0,7.29,0.0,14.58,10.94,151.5,Male,44,Gold,Klang,No
+R00593,2025-02-21,Kepong,Kuala Lumpur,Dairy & Eggs,No Promotion,1.0,12.96,0.0,12.96,10.37,72.2,Male,21,Basic,Kepong,Yes
+R00594,2025-05-27,Subang Jaya,Selangor,Household,No Promotion,5.0,34.67,0.0,173.35,112.68,26.0,Female,40,Gold,Klang,No
+R00595,2025-05-05,Shah Alam,Selangor,Fresh Produce,No Promotion,1.65,4.34,0.0,7.16,5.37,30.7,Female,34,Basic,Shah Alam,Yes
+R00596,2025-12-13,Cheras,Kuala Lumpur,Beverages,No Promotion,2.0,5.11,0.0,10.22,7.15,83.9,Male,42,Basic,Kajang,Yes
+R00597,2025-06-16,Shah Alam,Selangor,Fresh Produce,No Promotion,2.46,6.84,0.0,16.83,12.62,22.9,Female,39,Basic,Shah Alam,Yes
+R00598,2025-03-08,Subang Jaya,Selangor,Fresh Produce,No Promotion,1.18,10.34,0.0,12.2,9.15,29.8,Male,36,Gold,Subang Jaya,No
+R00599,2025-04-02,Bangsar,Kuala Lumpur,Beverages,No Promotion,5.0,2.9,0.0,14.5,10.15,65.5,Female,35,Basic,Bangsar,Yes
+R00600,2025-04-14,Shah Alam,Selangor,Beverages,No Promotion,3.0,2.44,0.0,7.32,5.12,187.1,Male,36,Basic,Shah Alam,Yes
+R00601,2025-03-25,Klang,Selangor,Fresh Produce,No Promotion,1.15,11.68,0.0,13.43,10.07,42.2,Female,40,Silver,Klang,No
+R00602,2025-08-17,Kepong,Kuala Lumpur,Dry Goods,No Promotion,2.0,24.94,0.0,49.88,37.41,88.3,Male,61,Basic,Subang Jaya,No
+R00603,2025-11-12,Cheras,Kuala Lumpur,Beverages,Bundle,2.0,6.5,3.25,9.75,9.1,157.8,Female,38,Basic,Cheras,Yes
+R00604,2025-05-26,Shah Alam,Selangor,Dry Goods,No Promotion,5.0,5.58,0.0,27.9,20.92,135.5,Female,46,Gold,Shah Alam,Yes
+R00605,2025-01-25,Subang Jaya,Selangor,Household,No Promotion,1.0,18.24,0.0,18.24,11.86,62.8,Female,35,Silver,Kepong,No
+R00606,2025-10-07,Kajang,Selangor,Fresh Produce,No Promotion,1.21,4.39,0.0,5.31,3.98,20.3,Male,49,Basic,Kajang,Yes
+R00607,2025-09-15,Subang Jaya,Selangor,Dry Goods,No Promotion,3.0,6.23,0.0,18.69,14.02,72.1,Male,36,Gold,Subang Jaya,Yes
+R00608,2025-07-09,Kepong,Kuala Lumpur,Dairy & Eggs,No Promotion,4.0,7.32,0.0,29.28,23.42,13.0,Female,62,Gold,Kepong,No
+R00609,2025-01-23,Subang Jaya,Selangor,Dairy & Eggs,No Promotion,3.0,5.71,0.0,17.13,13.7,56.6,Female,47,Silver,Subang Jaya,No
+R00610,2025-05-10,Petaling Jaya,Selangor,Dry Goods,No Promotion,3.0,18.25,0.0,54.75,41.06,103.1,Male,45,Basic,Petaling Jaya,Yes
+R00611,2025-03-21,Subang Jaya,Selangor,Beverages,No Promotion,3.0,5.92,0.0,17.76,12.43,124.3,Male,18,Silver,Petaling Jaya,Yes
+R00612,2025-02-17,Subang Jaya,Selangor,Dry Goods,No Promotion,4.0,26.39,0.0,105.56,79.17,91.3,Male,40,Gold,Subang Jaya,No
+R00613,2025-12-12,Klang,Selangor,Household,No Promotion,2.0,22.96,0.0,45.92,29.85,66.4,Male,39,Silver,Klang,No
+R00614,2025-02-23,Petaling Jaya,Selangor,Dry Goods,No Promotion,4.0,9.41,0.0,37.64,28.23,101.6,Female,53,Gold,Petaling Jaya,Yes
+R00615,2025-05-16,Klang,Selangor,Beverages,No Promotion,1.0,2.26,0.0,2.26,1.58,98.7,Male,54,Silver,Klang,Yes
+R00616,2025-04-22,Klang,Selangor,Household,No Promotion,1.0,38.99,0.0,38.99,25.34,48.1,Male,21,Basic,Klang,Yes
+R00617,2025-06-17,Kepong,Kuala Lumpur,Household,No Promotion,3.0,33.82,0.0,101.46,65.95,46.5,Female,58,Silver,Kepong,No
+R00618,2025-03-08,Cheras,Kuala Lumpur,Dry Goods,No Promotion,2.0,5.43,0.0,10.86,8.14,135.7,Female,19,Basic,Bangsar,Yes
+R00619,2025-03-31,Shah Alam,Selangor,Dry Goods,No Promotion,1.0,11.83,0.0,11.83,8.87,143.7,Female,48,Basic,Shah Alam,Yes
+R00620,2025-06-02,Kajang,Selangor,Beverages,No Promotion,5.0,8.77,0.0,43.85,30.69,122.4,Female,18,Gold,Shah Alam,Yes
+R00621,2025-01-20,Petaling Jaya,Selangor,Fresh Produce,No Promotion,1.13,4.0,0.0,4.52,3.39,48.8,Female,34,Basic,Petaling Jaya,Yes
+R00622,2025-11-03,Klang,Selangor,Dry Goods,No Promotion,5.0,21.43,0.0,107.15,80.36,51.0,Male,39,Basic,Klang,No
+R00623,2025-02-27,Klang,Selangor,Fresh Produce,No Promotion,2.77,6.84,0.0,18.95,14.21,28.8,Female,37,Gold,Klang,Yes
+R00624,2025-11-12,Klang,Selangor,Dairy & Eggs,No Promotion,5.0,6.52,0.0,32.6,26.08,31.3,Male,45,Basic,Klang,No
+R00625,2025-08-07,Subang Jaya,Selangor,Fresh Produce,No Promotion,0.88,5.86,0.0,5.16,3.87,44.4,Female,37,Gold,Subang Jaya,No
+R00626,2025-10-25,Kepong,Kuala Lumpur,Dry Goods,No Promotion,3.0,18.42,0.0,55.26,41.45,126.3,Male,47,Gold,Kepong,No
+R00627,2025-04-01,Shah Alam,Selangor,Household,No Promotion,3.0,19.78,0.0,59.34,38.57,35.9,Female,37,Silver,Cheras,Yes
+R00628,2025-03-17,Cheras,Kuala Lumpur,Fresh Produce,No Promotion,2.26,6.74,0.0,15.23,11.42,32.0,Male,36,Silver,Cheras,Yes
+R00629,2025-03-07,Bangsar,Kuala Lumpur,Beverages,No Promotion,3.0,2.96,0.0,8.88,6.22,110.7,Female,40,Basic,Bangsar,Yes
+R00630,2025-03-29,Kajang,Selangor,Dairy & Eggs,Bundle,2.0,4.04,1.62,6.46,6.46,10.7,Male,21,Basic,Klang,Yes
+R00631,2025-01-24,Shah Alam,Selangor,Fresh Produce,No Promotion,0.88,6.04,0.0,5.32,3.99,26.9,Male,37,Basic,Shah Alam,No
+R00632,2025-08-15,Bangsar,Kuala Lumpur,Dairy & Eggs,No Promotion,4.0,4.32,0.0,17.28,13.82,47.6,Female,36,Silver,Bangsar,No
+R00633,2025-10-14,Subang Jaya,Selangor,Dairy & Eggs,No Promotion,2.0,11.92,0.0,23.84,19.07,51.5,Female,37,Silver,Kajang,No
+R00634,2025-08-21,Cheras,Kuala Lumpur,Fresh Produce,No Promotion,1.43,5.98,0.0,8.55,6.41,17.4,Male,31,Basic,Cheras,Yes
+R00635,2025-10-21,Petaling Jaya,Selangor,Fresh Produce,No Promotion,2.54,3.15,0.0,8.0,6.0,40.4,Male,39,Basic,Petaling Jaya,Yes
+R00636,2025-11-13,Cheras,Kuala Lumpur,Dry Goods,No Promotion,2.0,27.16,0.0,54.32,40.74,133.5,Female,36,Basic,Cheras,No
+R00637,2025-05-03,Petaling Jaya,Selangor,Dairy & Eggs,Bundle,3.0,10.63,7.97,23.92,25.51,11.5,Female,37,Basic,Petaling Jaya,No
+R00638,2025-08-25,Kepong,Kuala Lumpur,Beverages,Percentage off,1.0,7.31,0.73,6.58,5.12,121.9,Female,30,Basic,Kepong,Yes
+R00639,2025-04-07,Bangsar,Kuala Lumpur,Beverages,No Promotion,3.0,9.86,0.0,29.58,20.71,182.2,Female,36,Basic,Bangsar,No
+R00640,2025-02-13,Kepong,Kuala Lumpur,Dairy & Eggs,No Promotion,5.0,12.13,0.0,60.65,48.52,33.6,Female,37,Basic,Kepong,No
+R00641,2025-06-29,Kepong,Kuala Lumpur,Fresh Produce,No Promotion,2.27,8.03,0.0,18.23,13.67,33.4,Male,48,Basic,Kepong,No
+R00642,2025-10-16,Shah Alam,Selangor,Dairy & Eggs,No Promotion,1.0,13.91,0.0,13.91,11.13,70.3,Male,33,Silver,Kajang,No
+R00643,2025-09-17,Cheras,Kuala Lumpur,Household,No Promotion,5.0,13.78,0.0,68.9,44.78,68.9,Male,33,Basic,Cheras,No
+R00644,2025-10-04,Kepong,Kuala Lumpur,Fresh Produce,No Promotion,0.51,5.63,0.0,2.87,2.15,41.6,Female,19,Basic,Kepong,No
+R00645,2025-06-30,Bangsar,Kuala Lumpur,Beverages,No Promotion,5.0,8.57,0.0,42.85,29.99,74.1,Female,31,Silver,Cheras,No
+R00646,2025-01-30,Subang Jaya,Selangor,Household,No Promotion,3.0,14.03,0.0,42.09,27.36,73.5,Female,40,Silver,Petaling Jaya,No
+R00647,2025-02-06,Shah Alam,Selangor,Fresh Produce,No Promotion,1.24,6.27,0.0,7.77,5.83,28.7,Male,31,Silver,Kajang,No
+R00648,2025-08-13,Kajang,Selangor,Fresh Produce,No Promotion,2.8,3.43,0.0,9.6,7.2,24.0,Female,57,Basic,Kajang,Yes
+R00649,2025-08-15,Cheras,Kuala Lumpur,Dairy & Eggs,No Promotion,1.0,12.21,0.0,12.21,9.77,39.0,Female,51,Silver,Subang Jaya,No
+R00650,2025-03-24,Kepong,Kuala Lumpur,Dry Goods,No Promotion,5.0,7.08,0.0,35.4,26.55,80.1,Male,36,Gold,Kepong,No
+R00651,2025-07-20,Bangsar,Kuala Lumpur,Dry Goods,No Promotion,2.0,10.84,0.0,21.68,16.26,100.5,Female,33,Gold,Bangsar,No
+R00652,2025-08-18,Bangsar,Kuala Lumpur,Dairy & Eggs,No Promotion,2.0,6.93,0.0,13.86,11.09,60.8,Male,30,Silver,Petaling Jaya,Yes
+R00653,2025-05-20,Petaling Jaya,Selangor,Dry Goods,No Promotion,4.0,18.8,0.0,75.2,56.4,66.6,Male,30,Basic,Petaling Jaya,No
+R00654,2025-09-06,Bangsar,Kuala Lumpur,Fresh Produce,Percentage off,1.01,7.84,1.19,6.73,5.94,34.8,Female,31,Gold,Bangsar,No
+R00655,2025-02-15,Klang,Selangor,Beverages,No Promotion,4.0,8.73,0.0,34.92,24.44,125.7,Female,48,Gold,Cheras,No
+R00656,2025-02-27,Kepong,Kuala Lumpur,Fresh Produce,Percentage off,1.96,10.17,2.99,16.94,14.95,20.5,Female,39,Silver,Kepong,No
+R00657,2025-10-16,Petaling Jaya,Selangor,Household,No Promotion,2.0,10.21,0.0,20.42,13.27,94.9,Female,36,Silver,Petaling Jaya,Yes
+R00658,2025-09-25,Petaling Jaya,Selangor,Fresh Produce,No Promotion,0.8,3.57,0.0,2.86,2.14,27.5,Male,40,Silver,Petaling Jaya,No
+R00659,2025-12-27,Petaling Jaya,Selangor,Dry Goods,Percentage off,5.0,27.38,27.38,109.52,102.68,72.9,Female,58,Gold,Petaling Jaya,No
+R00660,2025-06-25,Klang,Selangor,Beverages,Bundle,1.0,8.24,1.24,7.0,5.77,89.5,Female,29,Gold,Klang,No
+R00661,2025-08-02,Klang,Selangor,Dairy & Eggs,Percentage off,4.0,12.42,12.42,37.26,39.74,30.3,Male,35,Basic,Bangsar,No
+R00662,2025-01-30,Cheras,Kuala Lumpur,Dairy & Eggs,No Promotion,5.0,9.22,0.0,46.1,36.88,7.7,Male,39,Gold,Cheras,No
+R00663,2025-09-01,Kepong,Kuala Lumpur,Fresh Produce,No Promotion,0.99,4.59,0.0,4.54,3.41,43.7,Male,18,Basic,Kepong,Yes
+R00664,2025-05-15,Bangsar,Kuala Lumpur,Fresh Produce,No Promotion,1.1,8.83,0.0,9.71,7.28,35.0,Male,67,Basic,Bangsar,No
+R00665,2025-03-06,Subang Jaya,Selangor,Dairy & Eggs,Bundle,2.0,7.57,3.78,11.36,12.11,42.0,Female,26,Silver,Subang Jaya,Yes
+R00666,2025-02-27,Shah Alam,Selangor,Beverages,Percentage off,5.0,6.26,3.13,28.17,21.91,102.2,Male,45,Gold,Shah Alam,No
+R00667,2025-11-20,Cheras,Kuala Lumpur,Fresh Produce,No Promotion,1.73,5.97,0.0,10.33,7.75,36.9,Male,52,Basic,Shah Alam,Yes
+R00668,2025-12-27,Klang,Selangor,Household,No Promotion,1.0,24.55,0.0,24.55,15.96,68.1,Female,41,Gold,Subang Jaya,No
+R00669,2025-02-01,Shah Alam,Selangor,Household,No Promotion,2.0,36.5,0.0,73.0,47.45,70.5,Male,57,Silver,Shah Alam,No
+R00670,2025-12-03,Bangsar,Kuala Lumpur,Beverages,No Promotion,3.0,4.7,0.0,14.1,9.87,130.0,Female,50,Gold,Bangsar,No
+R00671,2025-03-27,Shah Alam,Selangor,Beverages,Bundle,3.0,5.58,2.51,14.23,11.72,73.0,Female,40,Silver,Shah Alam,No
+R00672,2025-08-13,Kepong,Kuala Lumpur,Household,No Promotion,4.0,29.18,0.0,116.72,75.87,67.2,Female,35,Basic,Kepong,No
+R00673,2025-12-01,Cheras,Kuala Lumpur,Beverages,No Promotion,1.0,9.23,0.0,9.23,6.46,87.0,Female,47,Gold,Bangsar,No
+R00674,2025-04-07,Bangsar,Kuala Lumpur,Dry Goods,No Promotion,3.0,6.09,0.0,18.27,13.7,108.6,Male,52,Silver,Bangsar,Yes
+R00675,2025-08-14,Bangsar,Kuala Lumpur,Dry Goods,No Promotion,1.0,7.41,0.0,7.41,5.56,151.5,Female,30,Gold,Cheras,No
+R00676,2025-07-16,Bangsar,Kuala Lumpur,Dry Goods,No Promotion,5.0,12.17,0.0,60.85,45.64,84.8,Male,41,Gold,Bangsar,No
+R00677,2025-01-22,Kepong,Kuala Lumpur,Household,No Promotion,5.0,12.07,0.0,60.35,39.23,76.6,Female,18,Gold,Kepong,No
+R00678,2025-09-15,Kepong,Kuala Lumpur,Beverages,No Promotion,1.0,7.57,0.0,7.57,5.3,172.8,Female,20,Silver,Kepong,Yes
+R00679,2025-10-06,Bangsar,Kuala Lumpur,Household,No Promotion,1.0,6.55,0.0,6.55,4.26,73.1,Female,75,Gold,Bangsar,No
+R00680,2025-03-24,Shah Alam,Selangor,Beverages,No Promotion,4.0,9.82,0.0,39.28,27.5,94.1,Male,40,Silver,Shah Alam,Yes
+R00681,2025-09-12,Kepong,Kuala Lumpur,Household,No Promotion,3.0,38.18,0.0,114.54,74.45,40.9,Female,48,Silver,Kepong,No
+R00682,2025-08-08,Kepong,Kuala Lumpur,Beverages,No Promotion,2.0,8.13,0.0,16.26,11.38,165.8,Male,46,Gold,Kepong,No
+R00683,2025-04-20,Bangsar,Kuala Lumpur,Dry Goods,Percentage off,4.0,9.45,9.45,28.35,28.35,100.9,Male,48,Silver,Bangsar,No
+R00684,2025-10-18,Subang Jaya,Selangor,Dry Goods,Bundle,1.0,7.1,1.06,6.04,5.32,69.0,Male,55,Gold,Bangsar,No
+R00685,2025-05-20,Cheras,Kuala Lumpur,Fresh Produce,No Promotion,1.27,7.96,0.0,10.11,7.58,42.8,Male,46,Gold,Cheras,No
+R00686,2025-01-30,Subang Jaya,Selangor,Dry Goods,Percentage off,5.0,16.99,12.74,72.21,63.71,89.6,Female,46,Basic,Klang,No
+R00687,2025-12-15,Cheras,Kuala Lumpur,Dairy & Eggs,No Promotion,2.0,4.28,0.0,8.56,6.85,50.2,Male,48,Basic,Cheras,No
+R00688,2025-06-07,Petaling Jaya,Selangor,Household,Percentage off,4.0,22.1,13.26,75.14,57.46,38.5,Female,23,Basic,Shah Alam,Yes
+R00689,2025-03-23,Cheras,Kuala Lumpur,Household,Percentage off,5.0,39.47,19.74,177.61,128.28,33.6,Male,28,Basic,Cheras,No
+R00690,2025-09-06,Bangsar,Kuala Lumpur,Dairy & Eggs,No Promotion,1.0,12.85,0.0,12.85,10.28,77.2,Female,18,Basic,Bangsar,No
+R00691,2025-07-03,Shah Alam,Selangor,Dairy & Eggs,No Promotion,4.0,6.35,0.0,25.4,20.32,59.1,Male,37,Basic,Kepong,Yes
+R00692,2025-03-31,Bangsar,Kuala Lumpur,Beverages,No Promotion,5.0,6.0,0.0,30.0,21.0,136.4,Female,38,Gold,Bangsar,No
+R00693,2025-08-29,Kajang,Selangor,Dairy & Eggs,Percentage off,5.0,12.63,15.79,47.36,50.52,33.3,Female,48,Basic,Kajang,No
+R00694,2025-02-22,Shah Alam,Selangor,Dry Goods,No Promotion,4.0,16.92,0.0,67.68,50.76,116.1,Female,40,Basic,Shah Alam,Yes
+R00695,2025-03-01,Cheras,Kuala Lumpur,Beverages,Bundle,4.0,5.8,4.64,18.56,16.24,170.4,Female,35,Gold,Cheras,Yes
+R00696,2025-01-19,Cheras,Kuala Lumpur,Beverages,No Promotion,5.0,2.3,0.0,11.5,8.05,145.3,Female,24,Basic,Cheras,Yes
+R00697,2025-03-25,Kepong,Kuala Lumpur,Dairy & Eggs,Percentage off,5.0,8.79,8.79,35.16,35.16,11.7,Male,19,Basic,Kepong,No
+R00698,2025-10-04,Shah Alam,Selangor,Beverages,No Promotion,2.0,4.1,0.0,8.2,5.74,94.9,Female,36,Gold,Shah Alam,No
+R00699,2025-04-24,Bangsar,Kuala Lumpur,Household,No Promotion,4.0,22.31,0.0,89.24,58.01,36.8,Male,38,Basic,Bangsar,Yes
+R00700,2025-03-19,Petaling Jaya,Selangor,Beverages,Bundle,2.0,2.63,0.79,4.47,3.68,139.7,Male,18,Gold,Petaling Jaya,No
+R00701,2025-07-06,Klang,Selangor,Fresh Produce,No Promotion,2.54,10.12,0.0,25.7,19.28,24.2,Male,39,Silver,Klang,No
+R00702,2025-08-05,Klang,Selangor,Fresh Produce,No Promotion,1.33,11.71,0.0,15.57,11.68,30.0,Female,42,Silver,Klang,Yes
+R00703,2025-02-21,Kepong,Kuala Lumpur,Beverages,No Promotion,5.0,4.8,0.0,24.0,16.8,107.3,Male,43,Gold,Kepong,No
+R00704,2025-03-22,Kajang,Selangor,Fresh Produce,No Promotion,2.21,4.51,0.0,9.97,7.48,34.2,Female,29,Basic,Kajang,No
+R00705,2025-12-06,Bangsar,Kuala Lumpur,Fresh Produce,Bundle,2.75,10.83,4.47,25.31,22.34,23.9,Female,57,Gold,Bangsar,No
+R00706,2025-10-17,Klang,Selangor,Fresh Produce,Bundle,0.86,6.35,0.82,4.64,4.1,12.2,Male,37,Silver,Cheras,No
+R00707,2025-11-17,Klang,Selangor,Dry Goods,Percentage off,1.0,28.17,7.04,21.13,21.13,100.1,Male,21,Silver,Petaling Jaya,Yes
+R00708,2025-08-03,Subang Jaya,Selangor,Dairy & Eggs,No Promotion,1.0,12.08,0.0,12.08,9.66,34.6,Male,61,Basic,Subang Jaya,Yes
+R00709,2025-06-19,Petaling Jaya,Selangor,Beverages,No Promotion,3.0,3.89,0.0,11.67,8.17,118.0,Male,36,Basic,Petaling Jaya,Yes
+R00710,2025-07-17,Petaling Jaya,Selangor,Beverages,No Promotion,4.0,5.91,0.0,23.64,16.55,73.4,Male,26,Basic,Petaling Jaya,Yes
+R00711,2025-09-19,Shah Alam,Selangor,Dairy & Eggs,No Promotion,3.0,9.79,0.0,29.37,23.5,21.4,Male,47,Basic,Shah Alam,Yes
+R00712,2025-01-04,Kepong,Kuala Lumpur,Dairy & Eggs,No Promotion,2.0,8.45,0.0,16.9,13.52,27.3,Female,38,Silver,Kepong,No
+R00713,2025-12-31,Subang Jaya,Selangor,Fresh Produce,No Promotion,1.74,4.03,0.0,7.01,5.26,30.7,Female,39,Silver,Bangsar,No
+R00714,2025-06-15,Kepong,Kuala Lumpur,Dry Goods,No Promotion,4.0,5.54,0.0,22.16,16.62,101.4,Male,58,Gold,Kepong,No
+R00715,2025-01-01,Subang Jaya,Selangor,Fresh Produce,Percentage off,0.86,9.01,0.77,6.98,5.81,14.0,Female,39,Silver,Subang Jaya,No
+R00716,2025-11-01,Shah Alam,Selangor,Beverages,Percentage off,4.0,6.8,6.8,20.4,19.04,94.8,Male,27,Silver,Shah Alam,Yes
+R00717,2025-07-20,Kepong,Kuala Lumpur,Household,No Promotion,5.0,34.74,0.0,173.7,112.91,64.9,Male,27,Basic,Kepong,Yes
+R00718,2025-04-30,Bangsar,Kuala Lumpur,Beverages,No Promotion,4.0,9.81,0.0,39.24,27.47,154.8,Male,18,Silver,Kajang,No
+R00719,2025-04-14,Subang Jaya,Selangor,Fresh Produce,No Promotion,2.11,7.22,0.0,15.23,11.43,36.8,Female,40,Gold,Subang Jaya,No
+R00720,2025-07-01,Kajang,Selangor,Fresh Produce,No Promotion,0.8,10.89,0.0,8.71,6.53,39.2,Female,34,Silver,Kajang,Yes
+R00721,2025-11-13,Subang Jaya,Selangor,Dry Goods,No Promotion,1.0,16.61,0.0,16.61,12.46,156.1,Male,52,Silver,Subang Jaya,No
+R00722,2025-08-12,Petaling Jaya,Selangor,Beverages,No Promotion,4.0,3.48,0.0,13.92,9.74,95.5,Male,39,Silver,Petaling Jaya,No
+R00723,2025-02-27,Subang Jaya,Selangor,Fresh Produce,No Promotion,1.02,5.9,0.0,6.02,4.51,34.5,Male,31,Silver,Subang Jaya,No
+R00724,2025-09-09,Klang,Selangor,Dairy & Eggs,No Promotion,1.0,6.21,0.0,6.21,4.97,51.8,Female,37,Silver,Klang,No
+R00725,2025-01-20,Kepong,Kuala Lumpur,Beverages,Percentage off,4.0,5.45,2.18,19.62,15.26,120.8,Female,20,Gold,Kepong,No
+R00726,2025-05-23,Shah Alam,Selangor,Household,Bundle,5.0,19.76,19.76,79.04,64.22,50.4,Female,39,Basic,Shah Alam,Yes
+R00727,2025-08-13,Klang,Selangor,Beverages,No Promotion,2.0,6.22,0.0,12.44,8.71,99.9,Male,37,Silver,Klang,Yes
+R00728,2025-12-09,Kajang,Selangor,Beverages,Bundle,5.0,4.87,6.09,18.26,17.04,127.3,Female,38,Gold,Cheras,No
+R00729,2025-04-03,Petaling Jaya,Selangor,Dry Goods,No Promotion,1.0,29.63,0.0,29.63,22.22,136.7,Male,27,Basic,Shah Alam,Yes
+R00730,2025-12-05,Klang,Selangor,Fresh Produce,No Promotion,2.79,9.2,0.0,25.67,19.25,37.6,Male,31,Gold,Klang,Yes
+R00731,2025-03-01,Klang,Selangor,Dry Goods,Percentage off,5.0,6.46,4.84,27.46,24.22,100.4,Female,28,Silver,Klang,No
+R00732,2025-09-22,Kepong,Kuala Lumpur,Beverages,No Promotion,1.0,8.39,0.0,8.39,5.87,88.7,Female,41,Gold,Bangsar,No
+R00733,2025-12-26,Bangsar,Kuala Lumpur,Dry Goods,No Promotion,3.0,21.76,0.0,65.28,48.96,54.3,Female,35,Silver,Bangsar,No
+R00734,2025-05-22,Shah Alam,Selangor,Dry Goods,No Promotion,2.0,18.55,0.0,37.1,27.83,79.1,Female,45,Basic,Petaling Jaya,No
+R00735,2025-07-29,Cheras,Kuala Lumpur,Beverages,Percentage off,3.0,9.88,2.96,26.68,20.75,86.0,Male,54,Gold,Cheras,No
+R00736,2025-05-08,Kepong,Kuala Lumpur,Fresh Produce,No Promotion,2.77,4.05,0.0,11.22,8.41,26.0,Male,41,Silver,Cheras,No
+R00737,2025-05-15,Kepong,Kuala Lumpur,Fresh Produce,No Promotion,1.25,7.66,0.0,9.57,7.18,22.9,Female,42,Gold,Kepong,No
+R00738,2025-11-06,Kajang,Selangor,Dairy & Eggs,No Promotion,2.0,14.39,0.0,28.78,23.02,42.8,Male,36,Basic,Kajang,Yes
+R00739,2025-12-08,Cheras,Kuala Lumpur,Fresh Produce,No Promotion,2.93,7.98,0.0,23.38,17.54,15.3,Male,57,Gold,Cheras,No
+R00740,2025-07-09,Bangsar,Kuala Lumpur,Fresh Produce,No Promotion,0.82,8.3,0.0,6.81,5.1,41.4,Male,36,Silver,Bangsar,Yes
+R00741,2025-01-23,Petaling Jaya,Selangor,Household,No Promotion,3.0,10.43,0.0,31.29,20.34,77.1,Male,51,Silver,Petaling Jaya,No
+R00742,2025-03-29,Cheras,Kuala Lumpur,Household,No Promotion,3.0,9.24,0.0,27.72,18.02,86.5,Male,38,Basic,Cheras,No
+R00743,2025-12-06,Kajang,Selangor,Dairy & Eggs,No Promotion,5.0,9.86,0.0,49.3,39.44,29.0,Female,64,Gold,Kajang,No
+R00744,2025-02-17,Subang Jaya,Selangor,Dry Goods,No Promotion,1.0,28.5,0.0,28.5,21.38,107.6,Male,33,Gold,Subang Jaya,No
+R00745,2025-11-02,Klang,Selangor,Beverages,No Promotion,1.0,9.79,0.0,9.79,6.85,161.8,Male,44,Silver,Klang,No
+R00746,2025-10-03,Petaling Jaya,Selangor,Household,No Promotion,2.0,12.86,0.0,25.72,16.72,76.6,Female,37,Gold,Petaling Jaya,No
+R00747,2025-10-01,Cheras,Kuala Lumpur,Fresh Produce,No Promotion,1.11,5.68,0.0,6.3,4.73,38.9,Male,52,Silver,Cheras,Yes
+R00748,2025-01-27,Klang,Selangor,Dry Goods,No Promotion,2.0,28.03,0.0,56.06,42.04,150.7,Female,18,Basic,Klang,No
+R00749,2025-06-24,Klang,Selangor,Dry Goods,No Promotion,3.0,9.63,0.0,28.89,21.67,146.2,Male,44,Silver,Klang,No
+R00750,2025-04-15,Shah Alam,Selangor,Dry Goods,No Promotion,4.0,24.35,0.0,97.4,73.05,137.1,Female,32,Basic,Bangsar,No
+R00751,2025-04-10,Shah Alam,Selangor,Dry Goods,Percentage off,5.0,28.72,28.72,114.88,107.7,90.5,Male,25,Basic,Shah Alam,Yes
+R00752,2025-06-20,Cheras,Kuala Lumpur,Fresh Produce,No Promotion,0.66,8.89,0.0,5.87,4.4,26.3,Female,53,Silver,Cheras,No
+R00753,2025-07-07,Kajang,Selangor,Fresh Produce,No Promotion,1.93,5.99,0.0,11.56,8.67,37.6,Female,42,Gold,Kajang,No
+R00754,2025-07-20,Cheras,Kuala Lumpur,Household,Percentage off,3.0,19.78,8.9,50.44,38.57,56.0,Male,33,Basic,Cheras,No
+R00755,2025-02-15,Shah Alam,Selangor,Household,No Promotion,4.0,35.51,0.0,142.04,92.33,49.7,Male,50,Gold,Shah Alam,No
+R00756,2025-10-08,Shah Alam,Selangor,Dairy & Eggs,No Promotion,5.0,12.51,0.0,62.55,50.04,9.1,Male,43,Silver,Shah Alam,No
+R00757,2025-11-22,Klang,Selangor,Household,Bundle,1.0,33.23,4.98,28.25,21.6,47.5,Male,23,Basic,Klang,Yes
+R00758,2025-03-07,Petaling Jaya,Selangor,Dairy & Eggs,No Promotion,1.0,12.33,0.0,12.33,9.86,56.9,Female,36,Basic,Petaling Jaya,Yes
+R00759,2025-05-11,Kepong,Kuala Lumpur,Dry Goods,Percentage off,3.0,25.43,19.07,57.22,57.22,129.1,Male,23,Basic,Kepong,Yes
+R00760,2025-05-15,Kepong,Kuala Lumpur,Dry Goods,No Promotion,1.0,7.31,0.0,7.31,5.48,107.5,Female,28,Silver,Kepong,Yes
+R00761,2025-10-05,Kepong,Kuala Lumpur,Dairy & Eggs,No Promotion,4.0,13.58,0.0,54.32,43.46,20.3,Male,40,Basic,Cheras,No
+R00762,2025-08-12,Shah Alam,Selangor,Dairy & Eggs,No Promotion,5.0,7.08,0.0,35.4,28.32,49.8,Male,37,Gold,Shah Alam,No
+R00763,2025-06-29,Bangsar,Kuala Lumpur,Household,No Promotion,4.0,33.46,0.0,133.84,87.0,82.6,Male,24,Basic,Bangsar,Yes
+R00764,2025-06-03,Kepong,Kuala Lumpur,Dairy & Eggs,No Promotion,1.0,5.54,0.0,5.54,4.43,63.0,Male,48,Silver,Kepong,No
+R00765,2025-07-14,Kepong,Kuala Lumpur,Fresh Produce,No Promotion,2.31,7.15,0.0,16.52,12.39,12.5,Male,41,Silver,Cheras,No
+R00766,2025-08-13,Bangsar,Kuala Lumpur,Dry Goods,Percentage off,1.0,19.12,2.87,16.25,14.34,80.9,Male,18,Silver,Bangsar,No
+R00767,2025-08-19,Klang,Selangor,Fresh Produce,Percentage off,1.73,11.05,1.91,17.21,14.34,10.6,Male,47,Basic,Kajang,No
+R00768,2025-05-13,Klang,Selangor,Dry Goods,No Promotion,2.0,6.56,0.0,13.12,9.84,79.0,Female,25,Basic,Klang,Yes
+R00769,2025-07-04,Bangsar,Kuala Lumpur,Beverages,No Promotion,3.0,4.85,0.0,14.55,10.18,156.8,Female,40,Gold,Bangsar,No
+R00770,2025-03-11,Bangsar,Kuala Lumpur,Fresh Produce,No Promotion,2.13,4.21,0.0,8.97,6.73,16.6,Female,37,Basic,Bangsar,No
+R00771,2025-05-12,Bangsar,Kuala Lumpur,Dry Goods,No Promotion,5.0,27.75,0.0,138.75,104.06,64.7,Male,56,Gold,Bangsar,No
+R00772,2025-08-22,Kepong,Kuala Lumpur,Fresh Produce,No Promotion,0.51,9.5,0.0,4.84,3.63,38.5,Male,45,Silver,Kajang,No
+R00773,2025-01-09,Cheras,Kuala Lumpur,Beverages,No Promotion,3.0,5.5,0.0,16.5,11.55,146.5,Female,46,Basic,Cheras,Yes
+R00774,2025-06-06,Kajang,Selangor,Dry Goods,No Promotion,4.0,7.73,0.0,30.92,23.19,131.1,Male,38,Gold,Petaling Jaya,Yes
+R00775,2025-07-09,Bangsar,Kuala Lumpur,Household,No Promotion,3.0,39.26,0.0,117.78,76.56,84.9,Male,32,Basic,Bangsar,No
+R00776,2025-12-24,Klang,Selangor,Dry Goods,Bundle,4.0,17.12,17.12,51.36,51.36,86.7,Female,56,Basic,Klang,No
+R00777,2025-06-29,Kepong,Kuala Lumpur,Household,No Promotion,5.0,33.72,0.0,168.6,109.59,50.5,Male,18,Basic,Kepong,No
+R00778,2025-08-02,Petaling Jaya,Selangor,Beverages,Bundle,1.0,3.78,0.57,3.21,2.65,144.3,Male,23,Silver,Petaling Jaya,No
+R00779,2025-09-11,Cheras,Kuala Lumpur,Dry Goods,No Promotion,4.0,6.2,0.0,24.8,18.6,119.5,Male,54,Silver,Kajang,No
+R00780,2025-10-04,Cheras,Kuala Lumpur,Dry Goods,No Promotion,3.0,23.59,0.0,70.77,53.08,147.9,Female,35,Basic,Bangsar,No
+R00781,2025-02-17,Kajang,Selangor,Beverages,No Promotion,1.0,8.05,0.0,8.05,5.64,84.8,Female,22,Basic,Shah Alam,No
+R00782,2025-02-13,Kajang,Selangor,Beverages,Percentage off,1.0,5.43,0.81,4.62,3.8,102.8,Male,21,Basic,Kajang,No
+R00783,2025-01-11,Kepong,Kuala Lumpur,Household,No Promotion,5.0,26.54,0.0,132.7,86.26,30.8,Female,40,Basic,Kepong,No
+R00784,2025-09-13,Klang,Selangor,Dairy & Eggs,Bundle,4.0,10.88,4.35,39.17,34.82,39.6,Female,31,Basic,Kepong,No
+R00785,2025-12-02,Bangsar,Kuala Lumpur,Dry Goods,Percentage off,2.0,27.02,10.81,43.23,40.53,69.7,Female,32,Basic,Bangsar,No
+R00786,2025-07-13,Petaling Jaya,Selangor,Fresh Produce,No Promotion,0.94,3.08,0.0,2.9,2.17,19.5,Male,25,Basic,Petaling Jaya,Yes
+R00787,2025-04-11,Kajang,Selangor,Dry Goods,No Promotion,5.0,10.73,0.0,53.65,40.24,68.2,Female,42,Silver,Kajang,No
+R00788,2025-05-08,Bangsar,Kuala Lumpur,Beverages,Percentage off,1.0,6.96,1.04,5.92,4.87,100.3,Female,43,Silver,Kepong,No
+R00789,2025-10-12,Cheras,Kuala Lumpur,Dry Goods,Bundle,4.0,20.72,12.43,70.45,62.16,38.9,Male,18,Basic,Subang Jaya,Yes
+R00790,2025-10-03,Petaling Jaya,Selangor,Fresh Produce,No Promotion,1.82,6.41,0.0,11.67,8.75,41.8,Male,60,Gold,Bangsar,No
+R00791,2025-03-25,Cheras,Kuala Lumpur,Fresh Produce,No Promotion,2.7,7.65,0.0,20.66,15.49,35.7,Male,30,Basic,Cheras,Yes
+R00792,2025-11-15,Klang,Selangor,Dairy & Eggs,Percentage off,4.0,8.36,8.36,25.08,26.75,30.7,Female,44,Basic,Bangsar,No
+R00793,2025-08-14,Shah Alam,Selangor,Fresh Produce,Percentage off,1.91,8.46,1.62,14.54,12.12,0.6,Female,31,Gold,Shah Alam,No
+R00794,2025-03-25,Klang,Selangor,Dry Goods,Percentage off,4.0,14.77,14.77,44.31,44.31,74.1,Male,38,Basic,Petaling Jaya,No
+R00795,2025-03-05,Kajang,Selangor,Beverages,No Promotion,3.0,7.83,0.0,23.49,16.44,129.5,Male,52,Gold,Cheras,No
+R00796,2025-06-13,Petaling Jaya,Selangor,Dry Goods,No Promotion,5.0,25.28,0.0,126.4,94.8,56.1,Male,30,Silver,Petaling Jaya,Yes
+R00797,2025-05-30,Subang Jaya,Selangor,Household,Bundle,3.0,28.81,21.61,64.82,56.18,60.5,Female,32,Silver,Subang Jaya,No
+R00798,2025-09-06,Petaling Jaya,Selangor,Household,No Promotion,3.0,19.21,0.0,57.63,37.46,58.6,Female,47,Basic,Petaling Jaya,No
+R00799,2025-06-02,Kajang,Selangor,Dry Goods,No Promotion,4.0,25.84,0.0,103.36,77.52,48.3,Female,65,Silver,Bangsar,No
+R00800,2025-05-05,Kajang,Selangor,Dry Goods,No Promotion,4.0,12.88,0.0,51.52,38.64,89.1,Female,33,Gold,Kajang,No
+R00801,2025-05-10,Kajang,Selangor,Fresh Produce,No Promotion,1.35,9.23,0.0,12.46,9.35,30.0,Female,42,Basic,Kajang,Yes
+R00802,2025-12-11,Subang Jaya,Selangor,Fresh Produce,No Promotion,2.92,6.65,0.0,19.42,14.56,12.7,Male,38,Basic,Subang Jaya,Yes
+R00803,2025-06-17,Shah Alam,Selangor,Fresh Produce,No Promotion,2.57,11.14,0.0,28.63,21.47,37.3,Male,39,Basic,Kajang,No
+R00804,2025-11-19,Bangsar,Kuala Lumpur,Dairy & Eggs,No Promotion,4.0,8.7,0.0,34.8,27.84,44.8,Female,57,Silver,Bangsar,No
+R00805,2025-05-12,Bangsar,Kuala Lumpur,Dairy & Eggs,Bundle,2.0,12.42,4.97,19.87,19.87,9.3,Male,24,Silver,Bangsar,Yes
+R00806,2025-03-26,Klang,Selangor,Dry Goods,No Promotion,2.0,22.78,0.0,45.56,34.17,67.3,Male,38,Gold,Klang,No
+R00807,2025-09-05,Cheras,Kuala Lumpur,Fresh Produce,No Promotion,0.77,8.34,0.0,6.42,4.82,28.3,Female,25,Silver,Cheras,No
+R00808,2025-07-06,Subang Jaya,Selangor,Household,Percentage off,3.0,39.14,17.61,99.81,76.32,69.7,Female,27,Basic,Subang Jaya,No
+R00809,2025-08-29,Shah Alam,Selangor,Dairy & Eggs,Percentage off,1.0,13.5,1.35,12.15,10.8,17.6,Male,39,Silver,Shah Alam,No
+R00810,2025-11-09,Cheras,Kuala Lumpur,Household,Bundle,3.0,10.35,6.21,24.84,20.18,52.2,Female,48,Basic,Kepong,No
+R00811,2025-11-30,Cheras,Kuala Lumpur,Dry Goods,No Promotion,5.0,18.17,0.0,90.85,68.14,122.2,Female,61,Gold,Bangsar,No
+R00812,2025-07-12,Klang,Selangor,Fresh Produce,No Promotion,1.71,4.22,0.0,7.22,5.41,31.5,Male,19,Basic,Klang,No
+R00813,2025-02-13,Bangsar,Kuala Lumpur,Beverages,Percentage off,4.0,3.98,3.18,12.74,11.14,89.1,Male,51,Gold,Bangsar,No
+R00814,2025-11-20,Kajang,Selangor,Dry Goods,No Promotion,1.0,28.7,0.0,28.7,21.52,93.2,Female,40,Basic,Petaling Jaya,No
+R00815,2025-01-19,Kepong,Kuala Lumpur,Dry Goods,No Promotion,3.0,12.14,0.0,36.42,27.32,109.3,Female,42,Gold,Shah Alam,No
+R00816,2025-05-04,Klang,Selangor,Fresh Produce,Percentage off,2.37,3.42,0.81,7.3,6.08,24.3,Male,38,Silver,Klang,No
+R00817,2025-04-18,Kepong,Kuala Lumpur,Household,No Promotion,3.0,38.41,0.0,115.23,74.9,70.0,Male,44,Gold,Petaling Jaya,No
+R00818,2025-10-06,Klang,Selangor,Beverages,No Promotion,2.0,6.14,0.0,12.28,8.6,132.4,Male,46,Basic,Subang Jaya,Yes
+R00819,2025-09-21,Klang,Selangor,Beverages,No Promotion,1.0,8.3,0.0,8.3,5.81,166.6,Female,35,Silver,Klang,No
+R00820,2025-04-20,Shah Alam,Selangor,Beverages,Percentage off,4.0,5.59,5.59,16.77,15.65,120.1,Male,50,Gold,Shah Alam,No
+R00821,2025-02-24,Klang,Selangor,Fresh Produce,No Promotion,2.07,8.81,0.0,18.24,13.68,30.4,Male,53,Gold,Klang,No
+R00822,2025-02-28,Klang,Selangor,Fresh Produce,No Promotion,1.62,8.97,0.0,14.53,10.9,15.8,Male,34,Basic,Petaling Jaya,Yes
+R00823,2025-11-16,Klang,Selangor,Beverages,No Promotion,5.0,3.96,0.0,19.8,13.86,166.6,Female,39,Silver,Klang,Yes
+R00824,2025-11-18,Bangsar,Kuala Lumpur,Beverages,No Promotion,3.0,6.84,0.0,20.52,14.36,98.1,Male,18,Basic,Bangsar,Yes
+R00825,2025-08-22,Klang,Selangor,Dry Goods,No Promotion,3.0,19.53,0.0,58.59,43.94,123.4,Female,24,Basic,Klang,No
+R00826,2025-11-22,Bangsar,Kuala Lumpur,Household,Percentage off,5.0,13.75,13.75,55.0,44.69,52.1,Male,47,Basic,Bangsar,No
+R00827,2025-12-06,Petaling Jaya,Selangor,Dry Goods,No Promotion,4.0,7.94,0.0,31.76,23.82,109.2,Male,30,Silver,Petaling Jaya,Yes
+R00828,2025-12-09,Kepong,Kuala Lumpur,Dry Goods,No Promotion,5.0,9.99,0.0,49.95,37.46,50.6,Female,35,Silver,Kepong,Yes
+R00829,2025-05-01,Kajang,Selangor,Beverages,No Promotion,1.0,2.1,0.0,2.1,1.47,135.1,Female,18,Silver,Kajang,Yes
+R00830,2025-07-31,Cheras,Kuala Lumpur,Dairy & Eggs,Bundle,4.0,14.0,8.4,47.6,44.8,29.8,Female,38,Gold,Shah Alam,No
+R00831,2025-12-21,Kajang,Selangor,Fresh Produce,Bundle,1.89,5.33,2.01,8.06,7.56,19.3,Male,39,Silver,Kajang,Yes
+R00832,2025-12-24,Shah Alam,Selangor,Beverages,No Promotion,3.0,6.9,0.0,20.7,14.49,146.0,Male,29,Basic,Bangsar,Yes
+R00833,2025-06-17,Kepong,Kuala Lumpur,Dairy & Eggs,No Promotion,1.0,8.33,0.0,8.33,6.66,44.8,Male,30,Basic,Kepong,No
+R00834,2025-11-26,Subang Jaya,Selangor,Dry Goods,No Promotion,5.0,9.27,0.0,46.35,34.76,56.4,Female,42,Basic,Subang Jaya,Yes
+R00835,2025-01-19,Kajang,Selangor,Fresh Produce,No Promotion,2.29,10.36,0.0,23.72,17.79,15.4,Female,35,Silver,Klang,Yes
+R00836,2025-06-24,Shah Alam,Selangor,Dry Goods,No Promotion,1.0,14.1,0.0,14.1,10.58,114.0,Female,33,Silver,Bangsar,No
+R00837,2025-07-26,Kepong,Kuala Lumpur,Fresh Produce,No Promotion,1.84,4.71,0.0,8.67,6.5,29.9,Female,45,Basic,Cheras,No
+R00838,2025-02-01,Petaling Jaya,Selangor,Beverages,No Promotion,5.0,9.17,0.0,45.85,32.1,91.4,Male,37,Basic,Petaling Jaya,No
+R00839,2025-09-01,Subang Jaya,Selangor,Household,No Promotion,1.0,36.81,0.0,36.81,23.93,67.2,Female,45,Gold,Subang Jaya,No
+R00840,2025-05-07,Kajang,Selangor,Beverages,No Promotion,5.0,6.03,0.0,30.15,21.1,93.2,Male,47,Basic,Kajang,No
+R00841,2025-06-17,Kajang,Selangor,Fresh Produce,No Promotion,1.95,10.3,0.0,20.08,15.06,17.1,Female,23,Basic,Kajang,No
+R00842,2025-07-06,Kajang,Selangor,Fresh Produce,Bundle,2.94,11.05,4.87,27.62,24.37,14.2,Female,45,Silver,Kajang,No
+R00843,2025-09-18,Kajang,Selangor,Fresh Produce,No Promotion,1.96,8.61,0.0,16.88,12.66,20.3,Female,35,Gold,Cheras,No
+R00844,2025-05-18,Kajang,Selangor,Beverages,No Promotion,2.0,5.98,0.0,11.96,8.37,183.4,Female,31,Gold,Kajang,No
+R00845,2025-12-13,Shah Alam,Selangor,Dairy & Eggs,No Promotion,2.0,4.06,0.0,8.12,6.5,55.0,Male,28,Silver,Shah Alam,Yes
+R00846,2025-09-22,Cheras,Kuala Lumpur,Dairy & Eggs,No Promotion,1.0,7.72,0.0,7.72,6.18,43.4,Female,18,Basic,Cheras,Yes
+R00847,2025-02-02,Kepong,Kuala Lumpur,Beverages,No Promotion,3.0,5.38,0.0,16.14,11.3,149.5,Female,44,Silver,Bangsar,No
+R00848,2025-08-28,Klang,Selangor,Dry Goods,No Promotion,1.0,27.44,0.0,27.44,20.58,147.5,Female,29,Silver,Kepong,No
+R00849,2025-02-04,Subang Jaya,Selangor,Beverages,No Promotion,5.0,4.52,0.0,22.6,15.82,164.6,Female,21,Silver,Petaling Jaya,Yes
+R00850,2025-06-22,Cheras,Kuala Lumpur,Beverages,No Promotion,2.0,3.35,0.0,6.7,4.69,82.8,Female,33,Basic,Cheras,Yes
+R00851,2025-09-23,Shah Alam,Selangor,Dry Goods,No Promotion,4.0,18.96,0.0,75.84,56.88,49.7,Female,43,Basic,Kepong,No
+R00852,2025-04-21,Shah Alam,Selangor,Dairy & Eggs,No Promotion,3.0,7.42,0.0,22.26,17.81,20.6,Female,58,Gold,Shah Alam,Yes
+R00853,2025-06-11,Klang,Selangor,Dry Goods,No Promotion,1.0,22.06,0.0,22.06,16.54,125.7,Male,46,Silver,Klang,Yes
+R00854,2025-01-17,Kepong,Kuala Lumpur,Fresh Produce,No Promotion,2.28,7.19,0.0,16.39,12.29,21.3,Female,38,Basic,Klang,Yes
+R00855,2025-12-16,Bangsar,Kuala Lumpur,Dry Goods,No Promotion,4.0,26.33,0.0,105.32,78.99,92.3,Female,35,Basic,Bangsar,Yes
+R00856,2025-05-20,Cheras,Kuala Lumpur,Fresh Produce,No Promotion,2.24,7.6,0.0,17.02,12.77,25.5,Female,56,Silver,Subang Jaya,No
+R00857,2025-01-07,Kajang,Selangor,Dry Goods,No Promotion,3.0,27.3,0.0,81.9,61.42,54.8,Male,61,Silver,Klang,Yes
+R00858,2025-04-14,Kajang,Selangor,Dry Goods,No Promotion,3.0,20.54,0.0,61.62,46.22,83.3,Female,18,Basic,Kajang,No
+R00859,2025-06-23,Kepong,Kuala Lumpur,Dry Goods,No Promotion,3.0,12.83,0.0,38.49,28.87,102.5,Female,18,Basic,Kepong,Yes
+R00860,2025-10-05,Subang Jaya,Selangor,Fresh Produce,Bundle,1.06,5.48,0.58,5.23,4.36,6.0,Male,22,Basic,Subang Jaya,Yes
+R00861,2025-03-17,Shah Alam,Selangor,Beverages,No Promotion,2.0,2.03,0.0,4.06,2.84,79.8,Female,55,Basic,Kepong,No
+R00862,2025-08-17,Kajang,Selangor,Beverages,No Promotion,5.0,5.71,0.0,28.55,19.98,122.3,Female,42,Gold,Kajang,Yes
+R00863,2025-10-17,Bangsar,Kuala Lumpur,Dairy & Eggs,No Promotion,3.0,9.31,0.0,27.93,22.34,47.8,Female,51,Gold,Subang Jaya,No
+R00864,2025-08-28,Subang Jaya,Selangor,Beverages,No Promotion,3.0,6.36,0.0,19.08,13.36,89.2,Female,48,Basic,Subang Jaya,Yes
+R00865,2025-03-02,Petaling Jaya,Selangor,Household,Bundle,1.0,36.36,9.09,27.27,23.63,35.5,Female,26,Silver,Petaling Jaya,No
+R00866,2025-10-26,Subang Jaya,Selangor,Dry Goods,No Promotion,4.0,7.01,0.0,28.04,21.03,100.7,Female,41,Basic,Subang Jaya,No
+R00867,2025-02-03,Bangsar,Kuala Lumpur,Dry Goods,Bundle,5.0,29.19,14.6,131.35,109.46,73.1,Female,38,Basic,Kepong,No
+R00868,2025-12-01,Kepong,Kuala Lumpur,Dairy & Eggs,Bundle,4.0,5.77,5.77,17.31,18.46,0.0,Male,45,Silver,Cheras,No
+R00869,2025-04-24,Cheras,Kuala Lumpur,Dairy & Eggs,No Promotion,3.0,14.51,0.0,43.53,34.82,43.3,Male,18,Gold,Kajang,No
+R00870,2025-12-18,Kepong,Kuala Lumpur,Fresh Produce,Percentage off,2.47,3.77,0.93,8.38,6.98,0.0,Male,44,Silver,Kepong,No
+R00871,2025-01-21,Subang Jaya,Selangor,Fresh Produce,No Promotion,2.06,9.98,0.0,20.56,15.42,32.0,Female,48,Silver,Subang Jaya,Yes
+R00872,2025-02-27,Kepong,Kuala Lumpur,Fresh Produce,No Promotion,0.91,9.66,0.0,8.79,6.59,43.6,Female,36,Basic,Bangsar,Yes
+R00873,2025-04-29,Bangsar,Kuala Lumpur,Dairy & Eggs,No Promotion,1.0,4.33,0.0,4.33,3.46,47.2,Female,36,Basic,Bangsar,Yes
+R00874,2025-01-13,Kajang,Selangor,Fresh Produce,No Promotion,0.73,8.78,0.0,6.41,4.81,33.4,Male,36,Silver,Kajang,No
+R00875,2025-10-05,Shah Alam,Selangor,Beverages,No Promotion,3.0,8.3,0.0,24.9,17.43,162.7,Male,45,Gold,Shah Alam,Yes
+R00876,2025-11-07,Kepong,Kuala Lumpur,Dry Goods,Bundle,5.0,13.63,6.82,61.33,51.11,54.4,Male,33,Basic,Kepong,No
+R00877,2025-03-10,Subang Jaya,Selangor,Dairy & Eggs,No Promotion,5.0,7.34,0.0,36.7,29.36,43.3,Male,28,Basic,Subang Jaya,Yes
+R00878,2025-11-21,Cheras,Kuala Lumpur,Dairy & Eggs,No Promotion,5.0,8.39,0.0,41.95,33.56,6.0,Male,48,Gold,Cheras,No
+R00879,2025-10-20,Cheras,Kuala Lumpur,Dry Goods,No Promotion,3.0,24.88,0.0,74.64,55.98,147.2,Female,33,Silver,Subang Jaya,No
+R00880,2025-01-09,Cheras,Kuala Lumpur,Fresh Produce,No Promotion,1.55,6.72,0.0,10.42,7.81,18.4,Female,32,Basic,Shah Alam,No
+R00881,2025-06-08,Shah Alam,Selangor,Beverages,No Promotion,5.0,5.17,0.0,25.85,18.1,124.7,Female,57,Silver,Subang Jaya,No
+R00882,2025-05-06,Kepong,Kuala Lumpur,Fresh Produce,No Promotion,0.89,3.46,0.0,3.08,2.31,49.2,Male,50,Gold,Kepong,No
+R00883,2025-05-04,Cheras,Kuala Lumpur,Fresh Produce,No Promotion,2.01,6.2,0.0,12.46,9.35,41.7,Female,47,Silver,Shah Alam,Yes
+R00884,2025-05-16,Kajang,Selangor,Dairy & Eggs,No Promotion,4.0,4.25,0.0,17.0,13.6,28.5,Male,26,Basic,Shah Alam,Yes
+R00885,2025-09-23,Klang,Selangor,Beverages,No Promotion,1.0,3.03,0.0,3.03,2.12,200.8,Male,50,Gold,Klang,No
+R00886,2025-12-09,Shah Alam,Selangor,Beverages,No Promotion,2.0,9.42,0.0,18.84,13.19,156.9,Female,32,Silver,Shah Alam,No
+R00887,2025-10-16,Klang,Selangor,Fresh Produce,No Promotion,2.35,3.94,0.0,9.26,6.94,27.1,Male,51,Basic,Klang,No
+R00888,2025-08-04,Petaling Jaya,Selangor,Household,No Promotion,2.0,14.45,0.0,28.9,18.78,56.3,Male,71,Silver,Petaling Jaya,Yes
+R00889,2025-11-13,Cheras,Kuala Lumpur,Household,No Promotion,5.0,34.31,0.0,171.55,111.51,51.9,Female,45,Basic,Cheras,Yes
+R00890,2025-02-15,Kajang,Selangor,Household,Percentage off,1.0,33.31,8.33,24.98,21.65,62.5,Female,29,Silver,Kajang,No
+R00891,2025-09-16,Shah Alam,Selangor,Fresh Produce,No Promotion,2.87,7.09,0.0,20.35,15.26,20.9,Male,37,Basic,Cheras,Yes
+R00892,2025-08-09,Subang Jaya,Selangor,Dairy & Eggs,No Promotion,5.0,5.85,0.0,29.25,23.4,52.6,Male,39,Basic,Bangsar,Yes
+R00893,2025-05-01,Petaling Jaya,Selangor,Fresh Produce,No Promotion,1.76,4.85,0.0,8.54,6.4,29.2,Male,18,Basic,Petaling Jaya,Yes
+R00894,2025-01-09,Petaling Jaya,Selangor,Household,No Promotion,1.0,16.83,0.0,16.83,10.94,56.7,Male,28,Basic,Petaling Jaya,No
+R00895,2025-08-27,Kajang,Selangor,Dairy & Eggs,No Promotion,5.0,6.01,0.0,30.05,24.04,40.6,Male,43,Basic,Kajang,Yes
+R00896,2025-02-10,Shah Alam,Selangor,Dry Goods,No Promotion,2.0,8.57,0.0,17.14,12.86,108.0,Female,25,Basic,Shah Alam,Yes
+R00897,2025-11-12,Shah Alam,Selangor,Fresh Produce,No Promotion,2.97,9.81,0.0,29.14,21.85,29.4,Female,63,Silver,Kepong,No
+R00898,2025-10-20,Klang,Selangor,Household,Percentage off,4.0,17.62,17.62,52.86,45.81,46.8,Male,22,Basic,Klang,No
+R00899,2025-10-30,Klang,Selangor,Beverages,No Promotion,3.0,7.25,0.0,21.75,15.22,130.8,Female,39,Silver,Subang Jaya,Yes
+R00900,2025-02-14,Cheras,Kuala Lumpur,Beverages,No Promotion,3.0,9.06,0.0,27.18,19.03,123.2,Male,37,Gold,Cheras,Yes
+R00901,2025-04-28,Cheras,Kuala Lumpur,Beverages,No Promotion,3.0,8.15,0.0,24.45,17.12,186.0,Female,38,Basic,Bangsar,Yes
+R00902,2025-09-04,Kajang,Selangor,Beverages,No Promotion,1.0,9.57,0.0,9.57,6.7,183.5,Female,45,Gold,Kajang,No
+R00903,2025-10-31,Bangsar,Kuala Lumpur,Dry Goods,No Promotion,2.0,16.79,0.0,33.58,25.18,111.7,Male,36,Gold,Bangsar,Yes
+R00904,2025-09-21,Bangsar,Kuala Lumpur,Household,No Promotion,1.0,14.89,0.0,14.89,9.68,103.5,Female,35,Basic,Bangsar,Yes
+R00905,2025-11-01,Petaling Jaya,Selangor,Dry Goods,No Promotion,4.0,6.33,0.0,25.32,18.99,57.9,Female,32,Basic,Petaling Jaya,No
+R00906,2025-07-30,Klang,Selangor,Dairy & Eggs,Percentage off,5.0,14.95,14.95,59.8,59.8,0.0,Female,42,Gold,Subang Jaya,No
+R00907,2025-06-25,Petaling Jaya,Selangor,Beverages,Bundle,5.0,3.09,1.54,13.91,10.82,107.6,Female,35,Basic,Petaling Jaya,No
+R00908,2025-10-26,Klang,Selangor,Fresh Produce,No Promotion,2.73,6.02,0.0,16.43,12.33,36.2,Male,42,Silver,Klang,Yes
+R00909,2025-10-24,Cheras,Kuala Lumpur,Fresh Produce,No Promotion,0.51,4.66,0.0,2.38,1.78,27.7,Male,25,Gold,Subang Jaya,No
+R00910,2025-05-26,Cheras,Kuala Lumpur,Fresh Produce,No Promotion,1.14,6.23,0.0,7.1,5.33,46.6,Female,39,Gold,Cheras,Yes
+R00911,2025-11-21,Shah Alam,Selangor,Fresh Produce,No Promotion,1.4,6.86,0.0,9.6,7.2,21.9,Male,44,Basic,Shah Alam,No
+R00912,2025-01-13,Subang Jaya,Selangor,Fresh Produce,Percentage off,0.58,4.65,0.67,2.03,2.02,18.1,Male,43,Basic,Subang Jaya,No
+R00913,2025-03-07,Petaling Jaya,Selangor,Dry Goods,No Promotion,5.0,10.62,0.0,53.1,39.82,122.3,Female,42,Gold,Petaling Jaya,No
+R00914,2025-06-10,Bangsar,Kuala Lumpur,Beverages,Percentage off,1.0,8.49,1.7,6.79,5.94,161.3,Male,31,Silver,Bangsar,No
+R00915,2025-10-12,Klang,Selangor,Beverages,Bundle,5.0,6.26,7.82,23.48,21.91,58.6,Male,42,Basic,Klang,No
+R00916,2025-03-07,Shah Alam,Selangor,Beverages,No Promotion,4.0,7.22,0.0,28.88,20.22,178.8,Female,53,Silver,Klang,No
+R00917,2025-12-10,Subang Jaya,Selangor,Fresh Produce,No Promotion,1.82,9.42,0.0,17.14,12.86,31.4,Male,25,Basic,Subang Jaya,Yes
+R00918,2025-02-18,Bangsar,Kuala Lumpur,Dry Goods,No Promotion,2.0,22.55,0.0,45.1,33.83,68.7,Male,32,Silver,Petaling Jaya,No
+R00919,2025-10-25,Petaling Jaya,Selangor,Fresh Produce,No Promotion,1.52,10.47,0.0,15.91,11.94,24.2,Female,29,Silver,Petaling Jaya,Yes
+R00920,2025-03-30,Cheras,Kuala Lumpur,Dairy & Eggs,No Promotion,1.0,8.18,0.0,8.18,6.54,40.7,Male,52,Basic,Cheras,Yes
+R00921,2025-10-30,Kepong,Kuala Lumpur,Dry Goods,No Promotion,3.0,24.72,0.0,74.16,55.62,58.2,Male,54,Silver,Kepong,No
+R00922,2025-01-06,Bangsar,Kuala Lumpur,Dry Goods,No Promotion,3.0,21.21,0.0,63.63,47.72,65.3,Male,36,Basic,Bangsar,No
+R00923,2025-08-12,Klang,Selangor,Fresh Produce,No Promotion,2.84,6.9,0.0,19.6,14.7,13.4,Female,40,Basic,Klang,Yes
+R00924,2025-05-08,Petaling Jaya,Selangor,Fresh Produce,No Promotion,2.53,11.42,0.0,28.89,21.67,23.0,Male,28,Basic,Petaling Jaya,Yes
+R00925,2025-12-10,Subang Jaya,Selangor,Dry Goods,No Promotion,5.0,17.07,0.0,85.35,64.01,134.3,Male,35,Silver,Petaling Jaya,Yes
+R00926,2025-06-27,Petaling Jaya,Selangor,Household,No Promotion,1.0,35.66,0.0,35.66,23.18,96.9,Male,43,Silver,Petaling Jaya,No
+R00927,2025-08-02,Shah Alam,Selangor,Household,No Promotion,4.0,28.8,0.0,115.2,74.88,28.6,Female,58,Gold,Kajang,No
+R00928,2025-01-15,Cheras,Kuala Lumpur,Fresh Produce,No Promotion,0.56,4.69,0.0,2.63,1.97,44.3,Female,49,Basic,Cheras,Yes
+R00929,2025-11-04,Klang,Selangor,Dairy & Eggs,Percentage off,2.0,6.79,2.72,10.86,10.86,23.3,Male,69,Silver,Klang,No
+R00930,2025-08-06,Cheras,Kuala Lumpur,Household,No Promotion,1.0,10.5,0.0,10.5,6.82,54.0,Female,49,Silver,Cheras,No
+R00931,2025-01-17,Klang,Selangor,Dry Goods,No Promotion,3.0,28.69,0.0,86.07,64.55,100.3,Male,31,Gold,Klang,No
+R00932,2025-09-03,Petaling Jaya,Selangor,Dry Goods,No Promotion,4.0,8.27,0.0,33.08,24.81,74.1,Female,42,Gold,Petaling Jaya,No
+R00933,2025-12-12,Klang,Selangor,Dairy & Eggs,Percentage off,3.0,14.93,8.96,35.83,35.83,19.3,Female,31,Gold,Klang,Yes
+R00934,2025-07-13,Bangsar,Kuala Lumpur,Beverages,No Promotion,1.0,3.36,0.0,3.36,2.35,191.4,Female,32,Basic,Bangsar,Yes
+R00935,2025-04-23,Subang Jaya,Selangor,Fresh Produce,No Promotion,2.89,9.89,0.0,28.58,21.44,38.3,Female,35,Basic,Subang Jaya,Yes
+R00936,2025-03-29,Subang Jaya,Selangor,Fresh Produce,No Promotion,2.9,11.85,0.0,34.36,25.77,29.5,Female,66,Gold,Subang Jaya,Yes
+R00937,2025-10-03,Shah Alam,Selangor,Dry Goods,No Promotion,4.0,23.88,0.0,95.52,71.64,120.6,Female,36,Basic,Shah Alam,Yes
+R00938,2025-03-13,Petaling Jaya,Selangor,Beverages,No Promotion,1.0,8.07,0.0,8.07,5.65,171.8,Male,30,Gold,Cheras,Yes
+R00939,2025-02-28,Kajang,Selangor,Dairy & Eggs,No Promotion,3.0,10.57,0.0,31.71,25.37,24.7,Female,18,Silver,Subang Jaya,Yes
+R00940,2025-07-08,Petaling Jaya,Selangor,Beverages,No Promotion,3.0,8.02,0.0,24.06,16.84,85.4,Male,36,Basic,Petaling Jaya,Yes
+R00941,2025-07-03,Subang Jaya,Selangor,Beverages,No Promotion,4.0,4.82,0.0,19.28,13.5,99.3,Male,43,Silver,Subang Jaya,No
+R00942,2025-03-08,Klang,Selangor,Dry Goods,Percentage off,4.0,17.38,6.95,62.57,52.14,69.5,Female,37,Gold,Shah Alam,No
+R00943,2025-12-04,Kepong,Kuala Lumpur,Dairy & Eggs,No Promotion,3.0,6.9,0.0,20.7,16.56,21.1,Male,55,Silver,Kepong,Yes
+R00944,2025-08-05,Kepong,Kuala Lumpur,Dry Goods,No Promotion,1.0,8.54,0.0,8.54,6.4,116.9,Male,53,Gold,Kepong,No
+R00945,2025-09-11,Kajang,Selangor,Fresh Produce,Percentage off,1.64,7.82,3.21,9.61,9.62,12.6,Female,29,Silver,Kajang,No
+R00946,2025-08-13,Shah Alam,Selangor,Fresh Produce,No Promotion,0.82,6.43,0.0,5.27,3.95,32.7,Female,18,Basic,Shah Alam,Yes
+R00947,2025-05-15,Petaling Jaya,Selangor,Beverages,No Promotion,5.0,6.57,0.0,32.85,23.0,148.7,Male,38,Basic,Petaling Jaya,No
+R00948,2025-01-31,Klang,Selangor,Household,No Promotion,4.0,11.81,0.0,47.24,30.71,61.2,Male,18,Silver,Kajang,Yes
+R00949,2025-12-21,Shah Alam,Selangor,Dry Goods,No Promotion,1.0,24.92,0.0,24.92,18.69,134.1,Male,52,Gold,Shah Alam,Yes
+R00950,2025-01-01,Bangsar,Kuala Lumpur,Fresh Produce,No Promotion,2.26,10.69,0.0,24.16,18.12,30.2,Male,22,Silver,Bangsar,Yes
+R00951,2025-08-13,Shah Alam,Selangor,Dry Goods,Percentage off,4.0,21.65,12.99,73.61,64.95,36.3,Female,40,Silver,Shah Alam,No
+R00952,2025-04-18,Kajang,Selangor,Fresh Produce,No Promotion,1.02,4.06,0.0,4.14,3.11,40.3,Female,26,Silver,Kajang,No
+R00953,2025-06-16,Klang,Selangor,Dry Goods,No Promotion,3.0,21.24,0.0,63.72,47.79,65.5,Female,31,Basic,Klang,Yes
+R00954,2025-06-04,Kepong,Kuala Lumpur,Fresh Produce,No Promotion,1.63,3.29,0.0,5.36,4.02,31.0,Male,40,Gold,Kepong,Yes
+R00955,2025-12-27,Subang Jaya,Selangor,Dairy & Eggs,No Promotion,3.0,8.69,0.0,26.07,20.86,30.5,Female,46,Basic,Subang Jaya,Yes
+R00956,2025-01-18,Kepong,Kuala Lumpur,Fresh Produce,No Promotion,2.36,10.01,0.0,23.62,17.72,33.3,Male,59,Silver,Kepong,Yes
+R00957,2025-06-08,Petaling Jaya,Selangor,Household,Percentage off,5.0,6.72,5.04,28.56,21.84,5.6,Male,56,Silver,Petaling Jaya,No
+R00958,2025-01-16,Klang,Selangor,Beverages,No Promotion,4.0,5.71,0.0,22.84,15.99,124.2,Male,35,Silver,Klang,No
+R00959,2025-11-13,Subang Jaya,Selangor,Dairy & Eggs,No Promotion,1.0,8.11,0.0,8.11,6.49,57.9,Female,38,Silver,Cheras,Yes
+R00960,2025-12-05,Shah Alam,Selangor,Beverages,Percentage off,5.0,7.88,5.91,33.49,27.58,73.8,Female,31,Basic,Shah Alam,Yes
+R00961,2025-06-10,Klang,Selangor,Dry Goods,No Promotion,4.0,25.43,0.0,101.72,76.29,66.2,Female,18,Silver,Klang,No
+R00962,2025-01-09,Kepong,Kuala Lumpur,Dry Goods,No Promotion,4.0,23.65,0.0,94.6,70.95,131.6,Female,36,Basic,Kepong,No
+R00963,2025-11-17,Petaling Jaya,Selangor,Fresh Produce,No Promotion,0.82,11.16,0.0,9.15,6.86,26.6,Female,18,Gold,Petaling Jaya,No
+R00964,2025-04-05,Kepong,Kuala Lumpur,Dry Goods,No Promotion,2.0,10.18,0.0,20.36,15.27,139.1,Male,36,Basic,Kepong,No
+R00965,2025-06-25,Bangsar,Kuala Lumpur,Dairy & Eggs,No Promotion,3.0,6.34,0.0,19.02,15.22,35.7,Male,33,Basic,Petaling Jaya,Yes
+R00966,2025-01-07,Klang,Selangor,Fresh Produce,No Promotion,1.1,3.09,0.0,3.4,2.55,20.2,Female,38,Gold,Klang,No
+R00967,2025-05-10,Bangsar,Kuala Lumpur,Beverages,No Promotion,1.0,8.35,0.0,8.35,5.84,169.9,Female,35,Silver,Kajang,Yes
+R00968,2025-01-01,Kajang,Selangor,Household,No Promotion,3.0,35.49,0.0,106.47,69.21,32.5,Male,30,Basic,Kajang,Yes
+R00969,2025-04-20,Cheras,Kuala Lumpur,Fresh Produce,No Promotion,1.28,4.7,0.0,6.02,4.51,41.0,Female,37,Gold,Cheras,Yes
+R00970,2025-05-06,Kepong,Kuala Lumpur,Dry Goods,No Promotion,1.0,27.8,0.0,27.8,20.85,72.5,Female,43,Basic,Subang Jaya,No
+R00971,2025-12-11,Subang Jaya,Selangor,Fresh Produce,Percentage off,2.54,11.21,7.12,21.35,21.36,3.4,Male,59,Basic,Subang Jaya,Yes
+R00972,2025-04-07,Kajang,Selangor,Dairy & Eggs,No Promotion,5.0,5.28,0.0,26.4,21.12,31.6,Female,40,Silver,Petaling Jaya,No
+R00973,2025-02-18,Subang Jaya,Selangor,Household,Percentage off,2.0,38.75,15.5,62.0,50.38,67.4,Female,34,Basic,Subang Jaya,No
+R00974,2025-11-02,Kepong,Kuala Lumpur,Household,Percentage off,5.0,29.45,36.81,110.44,95.71,51.8,Female,44,Gold,Kepong,No
+R00975,2025-02-22,Bangsar,Kuala Lumpur,Fresh Produce,No Promotion,1.46,10.91,0.0,15.93,11.95,23.9,Female,33,Basic,Bangsar,No
+R00976,2025-08-14,Bangsar,Kuala Lumpur,Fresh Produce,No Promotion,1.36,11.58,0.0,15.75,11.81,16.3,Female,29,Silver,Bangsar,Yes
+R00977,2025-07-25,Bangsar,Kuala Lumpur,Beverages,No Promotion,4.0,3.84,0.0,15.36,10.75,81.0,Female,55,Silver,Bangsar,No
+R00978,2025-07-20,Petaling Jaya,Selangor,Beverages,No Promotion,3.0,6.64,0.0,19.92,13.94,122.6,Female,50,Silver,Subang Jaya,Yes
+R00979,2025-11-14,Bangsar,Kuala Lumpur,Dairy & Eggs,No Promotion,5.0,12.6,0.0,63.0,50.4,35.2,Male,35,Basic,Bangsar,No
+R00980,2025-07-23,Petaling Jaya,Selangor,Dairy & Eggs,No Promotion,1.0,9.19,0.0,9.19,7.35,41.3,Male,32,Silver,Petaling Jaya,Yes
+R00981,2025-03-02,Shah Alam,Selangor,Dry Goods,Bundle,5.0,6.15,7.69,23.06,23.06,109.6,Female,37,Basic,Shah Alam,Yes
+R00982,2025-10-08,Shah Alam,Selangor,Fresh Produce,No Promotion,0.88,6.4,0.0,5.63,4.22,43.4,Male,55,Gold,Shah Alam,No
+R00983,2025-04-02,Shah Alam,Selangor,Dairy & Eggs,Bundle,4.0,6.51,5.21,20.83,20.83,13.9,Male,37,Basic,Shah Alam,Yes
+R00984,2025-01-29,Shah Alam,Selangor,Fresh Produce,No Promotion,1.37,8.58,0.0,11.75,8.82,30.7,Female,50,Silver,Shah Alam,Yes
+R00985,2025-10-24,Subang Jaya,Selangor,Dry Goods,No Promotion,2.0,28.44,0.0,56.88,42.66,104.1,Male,34,Silver,Cheras,Yes
+R00986,2025-06-04,Klang,Selangor,Dairy & Eggs,No Promotion,3.0,14.2,0.0,42.6,34.08,58.3,Female,44,Basic,Klang,Yes
+R00987,2025-03-08,Bangsar,Kuala Lumpur,Dairy & Eggs,Bundle,2.0,12.14,4.86,19.42,19.42,21.6,Female,39,Gold,Bangsar,No
+R00988,2025-05-24,Klang,Selangor,Dry Goods,No Promotion,5.0,12.86,0.0,64.3,48.22,93.9,Male,40,Silver,Shah Alam,No
+R00989,2025-06-05,Cheras,Kuala Lumpur,Beverages,Bundle,2.0,2.92,0.58,5.26,4.09,115.7,Female,41,Basic,Cheras,Yes
+R00990,2025-07-29,Kepong,Kuala Lumpur,Household,No Promotion,5.0,37.0,0.0,185.0,120.25,44.6,Female,43,Basic,Petaling Jaya,No
+R00991,2025-10-20,Petaling Jaya,Selangor,Beverages,No Promotion,2.0,2.49,0.0,4.98,3.49,93.2,Male,18,Silver,Petaling Jaya,No
+R00992,2025-04-24,Subang Jaya,Selangor,Household,No Promotion,3.0,23.46,0.0,70.38,45.75,34.5,Female,41,Silver,Subang Jaya,No
+R00993,2025-05-25,Klang,Selangor,Fresh Produce,No Promotion,2.37,4.83,0.0,11.45,8.59,10.0,Male,35,Basic,Klang,Yes
+R00994,2025-03-08,Klang,Selangor,Beverages,Percentage off,2.0,3.77,0.75,6.79,5.28,153.9,Female,31,Basic,Klang,No
+R00995,2025-12-17,Bangsar,Kuala Lumpur,Dairy & Eggs,No Promotion,3.0,7.41,0.0,22.23,17.78,23.6,Male,37,Gold,Bangsar,No
+R00996,2025-04-05,Klang,Selangor,Beverages,Percentage off,3.0,6.51,1.95,17.58,13.67,98.1,Male,28,Basic,Klang,No
+R00997,2025-08-26,Klang,Selangor,Dairy & Eggs,No Promotion,2.0,5.2,0.0,10.4,8.32,47.6,Male,38,Basic,Klang,Yes
+R00998,2025-01-18,Kajang,Selangor,Dairy & Eggs,Bundle,4.0,14.88,14.88,44.64,47.62,23.6,Female,28,Gold,Subang Jaya,No
+R00999,2025-12-06,Kepong,Kuala Lumpur,Fresh Produce,Percentage off,1.26,5.0,1.58,4.72,4.72,11.4,Male,18,Silver,Kepong,Yes
+R01000,2025-10-04,Subang Jaya,Selangor,Fresh Produce,Bundle,2.98,4.28,3.19,9.56,9.57,21.3,Male,50,Gold,Subang Jaya,No
